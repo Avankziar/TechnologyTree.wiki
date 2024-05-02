@@ -8,5 +8,5 @@ Folgende Werte können definiert werden:
 * RequiremenetToSee:
 ** ConditionQuery: Ein Liste von Anweisungen, welche definieren, welche Anforderungen Spieler brauchen um das Mcat sehen zu können und somit auch zu dessen SubCategory zu kommen. Es ist möglich diese Anweisungen zu entfernen, dadurch ist es immer für Spieler sichtbar.
 ** ShowDiffrentItemIfYouNormallyDontSeeIt: Ein Boolean-Wert, welcher wenn auf 'True' steht, dem Spieler das Item bei 'ItemIfYouCannotSee' anzeigt, obwohl er die Anforderungen nicht hat.
-** ItemIfYouCannotSee: Die (Itemdefinierung)[GER-How-to-define-Items] für das Gui, falls der Spieler die Mcat nicht sehen kann und 'ShowDiffrentItemIfYouNormallyDontSeeIt' auf 'True' steht.
-** ItemIfYouCanSee: Die (Itemdefinierung)[GER-How-to-define-Items] für das Gui, falls der Spieler die Anforderungen der Mcat erfüllt hat.
+** ItemIfYouCannotSee: Die [[Itemdefinierung|GER-How-to-define-Items]] für das Gui, falls der Spieler die Mcat nicht sehen kann und 'ShowDiffrentItemIfYouNormallyDontSeeIt' auf 'True' steht.
+** ItemIfYouCanSee: Die [[Itemdefinierung|GER-How-to-define-Items]] für das Gui, falls der Spieler die Anforderungen der Mcat erfüllt hat.
