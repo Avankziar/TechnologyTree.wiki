@@ -1,0 +1,1 @@
+ConditionQuery (dt. Bedingungsabfrage) sind in TT eine Reihe an Anweisung als Text weche Anforderungen definieren.
