@@ -7,3 +7,4 @@ How to<br>
 
 Mechanics
 * Globalpoll [[ENG|ENG-Globalpoll]] [[GER|GER-Globalpoll]]
+* SwitchMode [[ENG|ENG-SwitchMode]] [[GER|GER-SwitchMode]]
