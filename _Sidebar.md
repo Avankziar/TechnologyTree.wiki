@@ -4,5 +4,5 @@ How to<br>
 * ConditionQuery [[ENG|ENG-How-to-ConditionQuery]] [[GER|GER-How-to-ConditionQuery]]
 * Items [[ENG|ENG-How-to-Items]] [[GER|GER-How-to-Items]]
 * Groups [[ENG|ENG-How-to-Group]] [[GER|GER-How-to-Group]]
-Mechanics
+<br>Mechanics
 * Globalpoll [[ENG|ENG-Globalpoll]] [[GER|GER-Globalpoll]]
