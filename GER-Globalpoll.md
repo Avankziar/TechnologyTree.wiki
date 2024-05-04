@@ -16,3 +16,5 @@ Alle nachfolgenden Werte determinieren in Prozent, wieviel die Nicht-Teilnehmer 
 Nach dem alles abgelaufen ist, bekommen alle anwesenden Spieler eine Nachricht und es kann erneut gewählt werden.
 
 # Vorteile für Nicht-Teilnehmer
+
+[[Blub|GER-Globalpoll#ablauf]]
