@@ -37,6 +37,6 @@ Die Auswertung der Umfrage kann sehr speziell gesteuert werden.<br>
 In der Config-Datei ist der Pfad **'Do.TechnologyPoll.DaysOfTheMonth_ToProcessThePoll'** dazu gedacht.<br>
 Im Endeffekt kann man dort zwei Formate angeben:
 1. **'Uhrzeit':'Tag der Woche in Großbuchstaben und in Englisch':'Woche im Monat'**<br>
-Bsp.: **'20-00:SUNDAY:FIRST'** beschreibt, dass es um 20:00 am ersten Sonntag des Monats ausgeführt werden soll. Dabei ist 'SUNDAY' mit jedem Wochentag ersetztbar sowie 'FIRST' kann 'SECOND', 'THIRD', 'FOURTH' und 'FIFTH', da man im Monat nicht 28 Tage (oder 4 Wochen) sondern 30,4 Tage (oder 4,34 Wochen) im Durchschnitt hat.
+Bsp.: **'20-00:SUNDAY:FIRST'** beschreibt, dass es um 20:00 am ersten Sonntag des Monats ausgeführt werden soll. Dabei ist 'SUNDAY' mit jedem Wochentag ersetztbar sowie 'FIRST' kann 'SECOND', 'THIRD', 'FOURTH' und 'FIFTH' werden, da man im Monat nicht 28 Tage (oder 4 Wochen) sondern 30,4 Tage (oder 4,34 Wochen) im Durchschnitt hat.
 2. **'Uhrzeit':'Tag im Monat'**<br>
 Bsp.: **'20-00:1'** beschreibt, dass es um 20:00 am ersten Tag im Monat ausgeführt werden soll. Egal was für ein Wochentag das ist.
