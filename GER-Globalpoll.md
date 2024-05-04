@@ -1,11 +1,11 @@
 # Einführung
 Der Globalpoll (dt. Globale Umfrage) ist eine Mechanik für den Globalen Technologiebaum.<br>
-Anderes wie bei den [[PlayerAssociatedType|GER-How-to-PlayerAssociatedType]] SOLO oder GROUP muss es irgendein System geben wie alle Spieler miteinander entscheiden können, welche Technologie bei GLOBAL freigeschaltet wird.
+Anderes wie bei den [[PlayerAssociatedType|GER-How-to-PlayerAssociatedType]] **SOLO** oder **GROUP** muss es irgendein System geben wie alle Spieler miteinander entscheiden können, welche Technologie bei **GLOBAL** freigeschaltet wird.
 
 Damit das klappt wird ein Umfragesystem genutzt. Der Gedanke ist aber, dass man nicht unbedingt mitentscheiden muss um bestimmte Vorteile zu bekommen. Denn solange ein Spieler für eine Technologie abstimmt, wird eine Technologie genommen.
 
 # Ablauf
-Die Umfrage sollte nur auf einem Server gesteuert und ausgewertet werden. Dazu kann man den Config-Boolean 'Do.TechnologyPoll.ProcessPollOnMainServer' nutzen. Auf 'True' wird der Server die Umfrage auswerten.
+Die Umfrage sollte nur auf einem Server gesteuert und ausgewertet werden. Dazu kann man den Config-Boolean **'Do.TechnologyPoll.ProcessPollOnMainServer'** nutzen. Auf **'True'** wird der Server die Umfrage auswerten.
 
 Spieler haben in bestimmten Zyklen Zeit ihre Stimme für eine Technologie in dem Globalen Technologiebaum abzugeben. Damit alles fair ist, müssen Kosten, die für die gewählte Technologie anfallen vollständig beim Wählen entrichtet werden.<br>
 Sobald die Frist abgelaufen ist, werden die abgegeben Stimmen gezählt und die Technologie mit den meisten Stimmen wird genommen. Sollten zwei oder mehrere Technologien gleich viele Stimmen haben, so wird die Technologie genommen, welche zeitlich die erste Stimme bekommen hat.<br>
@@ -13,7 +13,7 @@ Nachdem die Technologie ausgewählt wurde, werden bei allen Teilnehmer die vorhe
 Bsp. Sollten 20 Spieler gewählt haben, zahlt jeder nur 1/20 des Preises.
 
 Alle Teilnehmer erhalten nun die vollen Vorteile der ausgewählten Technologie.<br>
-Für alle die nicht teilgenommen haben gibt einen Anteil an den Vorteile. Wie diese aussehen lässt sich in jeder Technologie Datei nachlesen unter dem Pfad 'OnlyForGlobal.ForUninvolvedPollParticipants'.<br>
+Für alle die nicht teilgenommen haben gibt einen Anteil an den Vorteile. Wie diese aussehen lässt sich in jeder Technologie Datei nachlesen unter dem Pfad **'OnlyForGlobal.ForUninvolvedPollParticipants'**.<br>
 Alle nachfolgenden Werte determinieren in Prozent, wieviel die Nicht-Teilnehmer von den Vorteilen erhalten. Mehr dazu weiter unten.<br>
 Nach dem alles abgelaufen ist, bekommen alle anwesenden Spieler eine Nachricht und es kann erneut gewählt werden.
 
@@ -34,9 +34,9 @@ Folgende Werte sind einstellbar:
 
 # Auswertungszyklus
 Die Auswertung der Umfrage kann sehr speziell gesteuert werden.<br>
-In der Config-Datei ist der Pfad 'Do.TechnologyPoll.DaysOfTheMonth_ToProcessThePoll' dazu gedacht.<br>
+In der Config-Datei ist der Pfad **'Do.TechnologyPoll.DaysOfTheMonth_ToProcessThePoll'** dazu gedacht.<br>
 Im Endeffekt kann man dort zwei Formate angeben:
-1. 'Uhrzeit':'Tag der Woche in Großbuchstaben und in Englisch':'Woche im Monat'<br>
-Bsp.: '20-00:SUNDAY:FIRST' beschreibt, dass es um 20:00 am ersten Sonntag des Monats ausgeführt werden soll. Dabei ist 'SUNDAY' mit jedem Wochentag ersetztbar sowie 'FIRST' kann 'SECOND', 'THIRD', 'FOURTH' und 'FIFTH', da man im Monat nicht 28 Tage (oder 4 Wochen) sondern 30,4 Tage (oder 4,34 Wochen) im Durchschnitt hat.
-2. 'Uhrzeit':'Tag im Monat'
-Bsp.: '20-00:1' beschreibt, dass es um 20:00 am ersten Tag im Monat ausgeführt werden soll. Egal was für ein Wochentag das ist.
+1. **'Uhrzeit':'Tag der Woche in Großbuchstaben und in Englisch':'Woche im Monat'**<br>
+Bsp.: **'20-00:SUNDAY:FIRST'** beschreibt, dass es um 20:00 am ersten Sonntag des Monats ausgeführt werden soll. Dabei ist 'SUNDAY' mit jedem Wochentag ersetztbar sowie 'FIRST' kann 'SECOND', 'THIRD', 'FOURTH' und 'FIFTH', da man im Monat nicht 28 Tage (oder 4 Wochen) sondern 30,4 Tage (oder 4,34 Wochen) im Durchschnitt hat.
+2. **'Uhrzeit':'Tag im Monat'**<br>
+Bsp.: **'20-00:1'** beschreibt, dass es um 20:00 am ersten Tag im Monat ausgeführt werden soll. Egal was für ein Wochentag das ist.
