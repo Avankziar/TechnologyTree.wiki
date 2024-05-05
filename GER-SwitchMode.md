@@ -4,7 +4,7 @@ Der SwitchMode ist eine zusätzliche Mechanik. Sie kann dazu eingesetzt werden d
 # Einstellungen
 Die Mechanik des SwitchMode kann man in der Config aktivieren oder deaktivieren. Dazu **'True'** im Pfad **'SwitchMode.isActive'**, falls es aktiviert sein soll.<br>
 Der Pfad **'SwitchMode.ModeList'** gibt an wie die SwitchMode definiert werden.<br>
-Grundlegend wird folgend definiert:
+Grundlegend wird folgend definiert:<br>
 **'Name des SwitchMode:Vergütungen getrennt durch ein Komma:Optionale Permission'**<br>
 Bsp.:<br>
 **'Money:ttexp,vanillaexp,money'**
