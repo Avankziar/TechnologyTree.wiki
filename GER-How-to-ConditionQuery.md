@@ -1,7 +1,7 @@
 ConditionQuery (dt. Bedingungsabfrage) sind in TT eine Reihe an Anweisung als Text weche Anforderungen definieren.<br>
 Die Funktion geht auf das Plugin [ModifierAndValueEntyController (Mavec)](https://github.com/Avankziar/ModifierAndValueEntryController/wiki/GER-ConditionQueryParser) zurück, welche durch das Interface mit [InterfaceHub](https://github.com/Avankziar/InterfaceHub/wiki) kommuniziert. Beides ist somit absolut zu nutzten, oder falls vorhanden, eine Alternative zu Mavec zu finden.
 
-Die [normalen Operatoren](https://github.com/Avankziar/ModifierAndValueEntryController/wiki/GER-ConditionQueryParser#baseconditionquery) sind hier nachzulesen.
+Die [normalen Operatoren](https://github.com/Avankziar/ModifierAndValueEntryController/wiki/GER-ConditionQueryParser#baseconditionquery) sind hier nachzulesen. (Zum Verständis der nachfolgenden Thematik nicht unerheblich)
 
 Eine normale ConditionQuery ist wie folgt:
 ```
