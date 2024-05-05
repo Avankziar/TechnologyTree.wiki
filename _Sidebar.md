@@ -9,4 +9,5 @@ How to<br>
 
 Mechanics
 * Globalpoll [[ENG|ENG-Globalpoll]] [[GER|GER-Globalpoll]]
+* Placed Blocks [[ENG|ENG-Placed-Blocks]] [[GER|GER-Placed-Blocks]]
 * SwitchMode [[ENG|ENG-SwitchMode]] [[GER|GER-SwitchMode]]
