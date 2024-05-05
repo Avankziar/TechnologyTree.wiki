@@ -14,4 +14,13 @@ Folgende Werte werden benötigt:
 * Spieler/Gruppe/Permission => Das Argument ist im eigentlichen Sinne optional und wird nur benötigt wenn vorangegangene Entscheidungen eine Angabe erzwingen.
 * * Spieler => Der Spielername wird benötigt, wenn bei dem PlayerAssociatedType **SOLO** ausgewählt wurde. Denn nun erwartet das Plugin, welchem spezifischen Spieler nun der Booster zukommt.
 * * Gruppe => Der Gruppenname wird benötigt, wenn bei dem PlayerAssocicatedType **GROUP** ausgewählt wurde. Denn nun erwartet das Plugin, welcher Gruppe von Spieler, dieser Booster zukommt.
-* Verbundener Spieler
+* * Permission => Sollte bei dem PlayerAssociatedType **GLOBAL** ausgewählt worden sein, so kann eine Permission angegeben werden, muss aber nicht. Die Angabe einer Permission sorgt dafür, dass nur die Spieler diesen Booster bekommen, welche die Permission auch besitzen.
+* Verbundener Spieler => Der Spieler der die Erstellung des Booster bewirkt hat. Dass kann ein Admin sein oder auch ein Spieler welcher bspw. durch einen Spielerfolg/Shopkauf etc. diesen ausgelöst hat. Aber achtung! Sollte es ein GLOBAL Externer Booster sein, so muss eine Platzhalter Permission trotzdem eingefügt werden! Wenn dennoch alle Spieler belohnt werden sollen durch den Booster, empfiehlt es sich eine Platzhalter Permission bei dem niedrigsten Permissionrang zu vergeben und diese dann zu nutzen.
+
+Wurde alles eingeben, werden die begünstigten Spieler, welche auch Online sind, benachrichtigt.
+
+# Entfernung von Externen Booster
+Sollte man im Falle des Falles einen externen Booster löschen wollen, geht das per Befehl. Dazu gibt es einen Listenbefehl, welche auch ein Klickbefehl verbaut hat, was das löschen erleichtert.
+
+Im Normalfall, werden externe Booster, sofern sie temporär sind, von einem im Hintergrund laufenden Task, nach ihrem Ablauf gelöscht. Dafür muss aber in der Config **'Do.DeleteExpireExternBooster.isMainServer'** auf **'True'** sein. Den Zyklus, wann überprüft werden soll, kann man auch per Config Pfad **'Do.DeleteExpireExternBooster.TaskRunInMinutes'** definierten. Standart sind 5 Minuten.<br>
+Sollte nun ein Externe Booster gelöscht worden sein, egal ob Manuell oder per Task, so wird nun geschaut, welcher Spieler betroffen ist und entsprechend getaggt, dass die Vergütung re-kalibriert wird. (Das geschieht auch Serverübergreifend!)
