@@ -1,0 +1,1 @@
+Hier erfolgt eine Auflistung aller TT internen ConditionQuery Replacer:
