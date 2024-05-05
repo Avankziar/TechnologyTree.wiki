@@ -3,6 +3,7 @@ How to<br>
 * EventType [[ENG|ENG-How-to-EventType]] [[GER|GER-How-to-EventType]]
 * PlayerAssociatedType [[ENG|ENG-How-to-PlayerAssociatedType]] [[GER|GER-How-to-PlayerAssociatedType]]
 * ConditionQuery [[ENG|ENG-How-to-ConditionQuery]] [[GER|GER-How-to-ConditionQuery]]
+* * ConditionQuery Replacer [[ENG|ENG-How-to-ConditionQuery-Replacer]] [[GER|GER-How-to-ConditionQuery-Replacer]]
 * Items [[ENG|ENG-How-to-Items]] [[GER|GER-How-to-Items]]
 * Groups [[ENG|ENG-How-to-Group]] [[GER|GER-How-to-Group]]
 
