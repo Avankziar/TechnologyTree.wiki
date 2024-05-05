@@ -7,7 +7,7 @@ Der Pfad **'SwitchMode.ModeList'** gibt an wie die SwitchMode definiert werden.<
 Grundlegend wird folgend definiert:<br>
 **'Name des SwitchMode:Vergütungen getrennt durch ein Komma:Optionale Permission'**<br>
 Bsp.:<br>
-**'Money:ttexp,vanillaexp,money'**
+**'Money:ttexp,vanillaexp,money'**<br>
 **'Vip:ttexp,vanillaexp,money,drops,cmd:here.your.permission**'
 
 Der Name des SwitchMode darf dabei immer nur ein Wort sein. Es darf nicht durch ein ' ' (Leerzeichen) unterbrochen werden. Unterstriche sind erlaubt. Denn der Name wird beim wechseln zum SwitchMode als Angabe benötigt.<br>
