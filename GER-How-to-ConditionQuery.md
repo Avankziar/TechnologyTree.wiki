@@ -32,9 +32,9 @@ Folgendes ist für eine Variabeldeklaration möglich:
 Das **'var1'** steht für den Benutzer der UUID 1. Oder anderes ausgedrückt, der zuerst angegebene Spieler. Meistens immer der Anwender selber.<br>
 Alles was nach dem = steht ist eine einzigartige vergebene Variabel, hier vom Sale Plugin. Diese Variabel werde von den externen Plugins über Mavec registriert und angewendet, so dass TT darauf auch zugreifen kann.
 
-Neben den externen benutzerdefinierten Variablen hat TT noch interne benutzerdefinierte Variablen. Hier wird kein Verweis auf den Anwender benötigt, weil davon direkt ausgegangen wird. In diesem Fall stellt TT intern die Frage ob der Spieler die Technologie **'stone_I' Level 1** erforscht hat. Hat er dies, so wandelt TT dies in ein **'true'** um, sodass danach folgendes stehen würde:#
-`f:true:==:true`
-Was ganz einfach **'f ist gleich => true ist gleich true'** wäre. Und da wahr gleich wahr auch wahr ergibt, könnte man sich bildlich vorstellen, dass am Ende eigentlich folgendes steht:
+Neben den externen benutzerdefinierten Variablen hat TT noch interne benutzerdefinierte Variablen. Hier wird kein Verweis auf den Anwender benötigt, weil davon direkt ausgegangen wird. In diesem Fall stellt TT intern die Frage ob der Spieler die Technologie **'stone_I' Level 1** erforscht hat. Hat er dies, so wandelt TT dies in ein **'true'** um, sodass danach folgendes stehen würde:<br>
+`f:true:==:true`<br>
+Was ganz einfach **'f ist gleich => true ist gleich true'** wäre. Und da wahr gleich wahr auch wahr ergibt, könnte man sich bildlich vorstellen, dass am Ende eigentlich folgendes steht:<br>
 `f:true`
 
 Weitere [[TT internen ConditionQuery Replacer|GER-How-to-ConditionQuery-Replacer]] (benutzerdefinierten Variabel) siehe hier.
