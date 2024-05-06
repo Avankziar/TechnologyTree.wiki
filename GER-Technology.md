@@ -1,1 +1,3 @@
 Technology (dt. Technologie)
+
+# TechnologyType
