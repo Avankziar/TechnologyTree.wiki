@@ -48,7 +48,7 @@ Folge Privilegien gibt es(Welche auch kausal mit den Rängen zusammenhängen):
 
 Nun ist kausaler Rang nicht gleich Privileg.<br>
 Denn sobald man der Gruppe beitritt, ist man ein Adept ohne Rechte.<br>
-Nehmen für ein Beispiel an, dass Spieler A vom Großmeister zum Rang VICE und Spieler B zum Rang COUNCILMEMBER befördert.<br>
+Nehmen wir für ein Beispiel an, dass Spieler A vom Großmeister zum Rang VICE und Spieler B zum Rang COUNCILMEMBER befördert.<br>
 Diese Beförderung hat erstmal **KEINEN** Einfluss auf den Besitzt der Privilegien, denn Privilegien müssen extra vergeben werden!<br>
 Nehmen wir weiterhin an dass NUR die kausalen Rechte an die jeweiligen Spieler vergeben werden.<br>
 Fall 1:<br>
