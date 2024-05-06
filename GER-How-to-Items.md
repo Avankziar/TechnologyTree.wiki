@@ -53,7 +53,7 @@ Blubb:
 ```
 
 # Replacer
-Wie schon geschrieben sind PlacerHolderAPI Replacer möglich. Aber auch interne Replacer sind möglich, hier folgt eine Auflistung:
+Wie schon geschrieben sind [PlacerHolderAPI](https://github.com/PlaceholderAPI) Replacer möglich. Aber auch interne Replacer sind möglich, hier folgt eine Auflistung:
 * %techexist% => Anzahl an **allen** Technologien, die existieren. Dabei werden die Anzahl der Level pro Technologie mitgezählt.
 * %solotechexist% => Anzahl an **SOLO** Technologien, die existieren. Dabei werden die Anzahl der Level pro Technologie mitgezählt.
 * %grouptechexist% => Anzahl an **GROUP** Technologien, die existieren. Dabei werden die Anzahl der Level pro Technologie mitgezählt.
@@ -82,21 +82,22 @@ Wie schon geschrieben sind PlacerHolderAPI Replacer möglich. Aber auch interne 
 * %player_associated_type% => [[PlayerAssociatedType|GER-How-to-PlayerAssociatedType]] der Haupt-, Unterkategorie oder der Technologie.
 * %overlying_category% => Interner Name für die Hauptkategorie aus der Sicht der Unterkategorie.
 * %overlying_category_displayname% => Anzeigename für die Hauptkategorie aus der Sicht der Unterkategorie.
-* %technologytype% => 
-* %maxtechlev% => 
-* %player_associated_type% => 
-* %acquiredtechlev% => 
-* %rawcostttexp% => 
-* %costttexp% => 
-* %rawcostvanillaexp% => 
-* %costvanillaexp% => 
-* %rawcostmoney% => 
-* %costmoney% => 
-* %rawcostmaterial% => 
-* %costmaterial% => 
-* %account_name% => 
-* %account_id% => 
-* %account_owner% => 
-* %account_category% => 
-* %account_balance% => 
-* %account_balance_formated% => 
+* %technologytype% => [[TechnologyType|GER-Technology#technologytype]] einer Technologie.
+* %maxtechlev% => Maximales Level der Technologie.
+* %acquiredtechlev% => Derzeitiges freigeschaltetes Level der Technologie.
+* %rawcostttexp% => Unformatierte TTExp Kosten des nächstmöglich freischaltbaren Level der Technologie.
+* %costttexp% => Formatierte TTExp Kosten des nächstmöglich freischaltbaren Level der Technologie. Format Bsp.: '50 TTExp'
+* %rawcostvanillaexp% => Unformatierte VanillaExp Kosten des nächstmöglich freischaltbaren Level der Technologie.
+* %costvanillaexp% => Formatierte VanillaExp Kosten des nächstmöglich freischaltbaren Level der Technologie. Format Bsp.: '50 VanillaExp'
+* %rawcostmoney% => Unformatierte Geld Kosten des nächstmöglich freischaltbaren Level der Technologie.
+* %costmoney% => Formatierte Geld Kosten des nächstmöglich freischaltbaren Level der Technologie. 
+* * Für Vault: '50.0 Dollars'
+* * Für IFH: (Was auch immer in der Währungsdatei eingestellt wurde für das Format)
+* %rawcostmaterial% => Unformatierte Material Kosten des nächstmöglich freischaltbaren Level der Technologie.
+* %costmaterial% => Formatierte VanillaExp Kosten des nächstmöglich freischaltbaren Level der Technologie. Format Bsp.: '1x Eichenholzbaumstamm' (Neue Zeile) '5x Eisenspitzhacken' etc.
+* %account_name% => Main default Accountname der Spielers. (Nur für IFH)
+* %account_id% => Main default Accountid der Spielers. (Nur für IFH)
+* %account_owner% => Main default Accounteigentümername der Spielers. (Nur für IFH)
+* %account_category% => Main default Accountcategory der Spielers. (Nur für IFH)
+* %account_balance% => Main default Accountkontostand der Spielers. (Nur für IFH)
+* %account_balance_formated% => Main default Accountkontostand als formatierten Text der Spielers. (Nur für IFH)
