@@ -1,8 +1,8 @@
 Um zu verhindern, dass Spieler für das Abbauen eines von einem Spieler gesetzten Blockes, wieder vergütet werden, gibt es die Mechanik der **Placed Blocks** (dt. gesetzte Blöcke).<br>
-Diese Mechanik läuft anderes als andere Mechaniken welche eine Datenbank benötigen nicht über die MySQL sondern über eine SQLite. SQLite ist eine Dateibasierende Datenbank. Dies sorgt dafür, dass auf jedem Server eine eigene Datei dafür erstellt wird. Es gibt eine Nachteile aber auch Vorteile, warum genau diese Speichermethode genau für **Placed Blocks** genommen wurde.<br>
+Diese Mechanik läuft anderes als andere Mechaniken welche eine Datenbank benötigen nicht über die MySQL sondern über eine SQLite. SQLite ist eine Dateibasierende Datenbank. Dies sorgt dafür, dass auf jedem Server eine eigene Datei dafür erstellt wird. Es gibt Nachteile aber auch Vorteile, warum genau diese Speichermethode genau für **Placed Blocks** genommen wurde.<br>
 
 # Nachteile
-Ein theoretischer Nachteil wäre, dass dies nicht Serverübergreifend wäre. Da ja aber auf jedem Server eine Datei existiert, kann man das vernachlässigen.<br>.
+Ein theoretischer Nachteil wäre, dass dies nicht Serverübergreifend wäre. Da ja aber auf jedem Server eine Datei existiert, kann man das vernachlässigen.<br>
 Ein weiterer wäre, das SQLite Speicher, womit dieser umgehen kann, begrenzt ist. Faustregel sind etwa 64 mb. Dem entgegen ist die eingesetzte Tabelle mit wenigen, aber wichtigen Werten besetzt.
 
 # Vorteile
