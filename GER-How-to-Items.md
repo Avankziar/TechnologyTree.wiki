@@ -4,7 +4,9 @@ Items werden in vielen Dateien definiert, dabei kann man immer folgendes nutzen:
 Blubb:
   Material: 'PLAYER_HEAD'
   HeadTexture: 'http://textures.minecraft.net/texture/9ae85f74f8e2c054b781a29fa9b25934ba63bb79f1de8a95b436d9bfdcaf4cd'
-  #HeadTexture kann nur funktionieren, wenn Material gleich PLAYER_HEAD ist. Um nun eine Texture auszuwählen, geht man auf die Webseite https://minecraft-heads.com/custom-heads/head/90891-question-mark-grey sucht sich dort einen Kopf aus und geht hinunter zu URL, diese URL wird an der Oben angegebenen URL angegeben nach dem letzten /
+  #HeadTexture kann nur funktionieren, wenn Material gleich PLAYER_HEAD ist. 
+  #Um nun eine Texture auszuwählen, geht man auf die Webseite https://minecraft-heads.com/custom-heads/head/90891-question-mark-grey 
+  #Sucht sich dort einen Kopf aus und geht hinunter zu URL, diese URL wird an der Oben angegebenen URL angegeben nach dem letzten /
   Amount: 1
   Displayname: '&3Super duper Item' #Kann PlaceHolerAPI Replacer annehmen sowie Farbe in normal und in Hex.
   CustomModelData: 5
