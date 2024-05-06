@@ -1,4 +1,8 @@
 Home [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
+MainCategory [[ENG|ENG-MainCategory]] [[GER|GER-MainCategory]]<br>
+SubCategory [[ENG|ENG-SubCategory]] [[GER|GER-SubCategory]]<br>
+Technology [[ENG|ENG-Technology]] [[GER|GER-Technology]]<br>
+
 How to<br>
 * ConditionQuery [[ENG|ENG-How-to-ConditionQuery]] [[GER|GER-How-to-ConditionQuery]]
 * * ConditionQuery Replacer [[ENG|ENG-How-to-ConditionQuery-Replacer]] [[GER|GER-How-to-ConditionQuery-Replacer]]
