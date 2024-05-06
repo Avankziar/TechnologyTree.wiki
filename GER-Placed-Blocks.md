@@ -6,7 +6,7 @@ Ein theoretischer Nachteil wäre, dass dies nicht Serverübergreifend wäre. Da 
 Ein weiterer wäre, das SQLite Speicher, womit dieser umgehen kann, begrenzt ist. Faustregel sind etwa 64 mb. Dem entgegen ist die eingesetzte Tabelle mit wenigen, aber wichtigen Werten besetzt.
 
 # Vorteile
-Der ausschlaggebende Vorteil ist die Schnelligkeit, wie Daten abgefragt werden können. Dies sorgt dafür, dass auch bei jedem BlockBreakEvent und BlockPlaceEvent diese Daten abgefragt werden können. Anderes wäre auch somit diese Mechanik nicht umsetzbar gewesen, da MineCraft MetaDaten auf Blöcke nicht erlaubt. Nur auf Items.
+Der ausschlaggebende Vorteil ist die Schnelligkeit, wie Daten abgefragt werden können. Dies sorgt dafür, dass auch bei jedem BlockBreakEvent und BlockPlaceEvent diese Daten abgefragt werden können. Anderes wäre auch somit diese Mechanik nicht umsetzbar gewesen, da Minecraft MetaDaten auf Blöcke nicht erlaubt. Nur auf Items.
 
 # Einstellungen
 Die Mechanik hat in der Config-Datei einige Einstellungsmöglichkeiten.<br>
