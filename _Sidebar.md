@@ -11,4 +11,5 @@ How to<br>
 Mechanics
 * Globalpoll [[ENG|ENG-Globalpoll]] [[GER|GER-Globalpoll]]
 * Placed Blocks [[ENG|ENG-Placed-Blocks]] [[GER|GER-Placed-Blocks]]
+* Registered Blocks [[ENG|ENG-Registered-Blocks]] [[GER|GER-Registered-Blocks]]
 * SwitchMode [[ENG|ENG-SwitchMode]] [[GER|GER-SwitchMode]]
