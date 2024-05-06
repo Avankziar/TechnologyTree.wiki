@@ -77,7 +77,7 @@ Wie schon geschrieben sind [PlacerHolderAPI](https://github.com/PlaceholderAPI) 
 * %blast_furnacemax% => Anzahl an registrierten Blöcken Type Schmelzofen, welcher der Spieler noch registrieren kann.
 * %smokerhas% => Anzahl an [[registrierten Blöcken|GER-Registered-Blocks]] Type Räucherofen, welcher der Spieler schon registriert hat.
 * %smokermax% => Anzahl an registrierten Blöcken Type Räucherofen, welcher der Spieler noch registrieren kann.
-* %intern_name% => Interner Name der Haupt-, Unterkategorie oder der Technologie.
+* %intern_name% => Interner Name der [[Haupt-|GER-MainCategory]], [[Unterkategorie|GER-SubCategory]] oder der [[Technologie|GER-Technology]].
 * %display_name% => Anzeigename für Chat etc. für die Haupt-, Unterkategorie oder der Technologie.
 * %player_associated_type% => [[PlayerAssociatedType|GER-How-to-PlayerAssociatedType]] der Haupt-, Unterkategorie oder der Technologie.
 * %overlying_category% => Interner Name für die Hauptkategorie aus der Sicht der Unterkategorie.
