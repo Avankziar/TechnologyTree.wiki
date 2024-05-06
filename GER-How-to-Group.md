@@ -29,7 +29,7 @@ Für Gruppen gibt es Ränge. Diese sind wie folgt:<br>
 
 Die Zahl hinter den Rängen hat mehrere Bedeutungen.<br>
 Zu einem haben die einen kausalen Zusammenhang mit den [[Gruppenprivilegien|GER-How-to-Group#privilege]], mehr dazu dann weiter unten. Zum anderen zeigt es die direkte Rangfolge von den Rängen. Umso kleiner die Zahl, umso höher ist der Rang.<br>
-Jedoch ist schon beschrieben, jeder Spieler mit einem Rang höher oder gleich **INVITEE(5)** kein Mitglied in der Gruppe. Somit bekommt man keinen Zugriff auf die Vorteile schon freigeschalteter Technologien, man ist aber auch keinen Abgaben unterlegen.
+Jedoch ist schon beschrieben, jeder Spieler mit einer Rangzahl höher oder gleich **INVITEE(5)** kein Mitglied in der Gruppe. Somit bekommt man keinen Zugriff auf die Vorteile schon freigeschalteter Technologien, man ist aber auch keinen Abgaben unterlegen.
 
 Neben all dem gibt es noch den theoretischen Rang des Großmeisters. Dieser ist in den meisten Fällen der Gründer der Gruppe. Dieser besitzt alle Privilegien und kann auch alle Privilegien an andere Gruppenmitglieder vergeben. Der Großmeister hat **IMMER** den Rang eines **MASTER** in sich und kann nicht degradiert oder logischerweise nicht befördert werden.
 
@@ -45,6 +45,22 @@ Folge Privilegien gibt es(Welche auch kausal mit den Rängen zusammenhängen):
 * CAN_RESEARCH(2) => Kann Technologien im GROUP Technologiebaum freischalten.
 * CAN_SENDINVITE(2) => Kann Spieler außerhalb der Gruppe, in die Gruppe einladen.
 * CAN_ACCEPT_APPLICATION(2) => Kann Bewerbungen andere Spieler, welche in keine Gruppe sind, akzeptieren.
+
+Nun ist kausaler Rang nicht gleich Privileg.<br>
+Denn sobald man der Gruppe beitritt, ist man ein Adept ohne Rechte.<br>
+Nehmen für ein Beispiel an, dass Spieler A vom Großmeister zum Rang VICE und Spieler B zum Rang COUNCILMEMBER befördert.<br>
+Diese Beförderung hat erstmal **KEINEN** Einfluss auf den Besitzt der Privilegien, denn Privilegien müssen extra vergeben werden!<br>
+Nehmen wir weiterhin an dass NUR die kausalen Rechte an die jeweiligen Spieler vergeben werden.<br>
+Fall 1:<br>
+Spieler B versucht nun das Privileg **CAN_RESEARCH** an Spieler B zu vergeben. Das wird nicht zugelassen, denn obwohl Spieler B den kausalen Rang für dieses Privileg erreicht hat, so hat Spieler A einen generell höheren Rang. Und das modifizieren von Privilegien von Gruppenmitglieder eines höheren Ranges ist nicht erlaubt. Gleichzeitig kann Spieler A sich das Recht nicht selbst vergeben, auch wenn der kausale Rang erreicht ist. Denn man kann sich selber ein Privileg nur entziehen, aber nicht vergeben.
+Fall 2:<br>
+Nun versucht Spieler A das Privileg **'CAN_PROMOTE'** Spieler B zu vergeben. Da Spieler A das Privileg selber hat UND im Rang höher steht als Spieler B, kann Spieler A das Privileg vergeben, obwohl der Spieler B den kausalen Rang dafür nicht hat.<br>
+Bedeutung die kausale Rang ist dafür da, dass man das Recht, sofern man es selber hat, auch an andere Spieler vergeben kann. Damit kann man Gruppenmitglieder eines niedrigen Rang ein Privileg vergeben, welches sie aber nicht selbst weitergeben können.
+
+Kurze Anmerkung für das Befördern und Degradieren von Gruppenmitglieder.<br>
+Vorrausgesetzt man das Privileg dafür, kann man Spieler welchen über einem im Rang stehen weder befördern noch degradieren.<br>
+Spieler welche befördern können, können andere Gruppenmitglieder, welche im Rang unter ihnen stehen, nur bis zu ihrem eigenem Rang befördern.
+Heißt ein COUNCILMEMBER kann einen ADEPT auch nur maximal zu einem COUNCILMEMBER befördern.
 
 # Upkeep
 
