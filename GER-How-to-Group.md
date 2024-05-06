@@ -52,15 +52,15 @@ Nehmen wir für ein Beispiel an, dass Spieler A vom Großmeister zum Rang VICE u
 Diese Beförderung hat erstmal **KEINEN** Einfluss auf den Besitzt der Privilegien, denn Privilegien müssen extra vergeben werden!<br>
 Nehmen wir weiterhin an dass NUR die kausalen Rechte an die jeweiligen Spieler vergeben werden.<br>
 Fall 1:<br>
-Spieler B versucht nun das Privileg **CAN_RESEARCH** an Spieler B zu vergeben. Das wird nicht zugelassen, denn obwohl Spieler B den kausalen Rang für dieses Privileg erreicht hat, so hat Spieler A einen generell höheren Rang. Und das modifizieren von Privilegien von Gruppenmitglieder eines höheren Ranges ist nicht erlaubt. Gleichzeitig kann Spieler A sich das Recht nicht selbst vergeben, auch wenn der kausale Rang erreicht ist. Denn man kann sich selber ein Privileg nur entziehen, aber nicht vergeben.
+Spieler B versucht nun das Privileg **CAN_RESEARCH** an Spieler A zu vergeben. Das wird nicht zugelassen, denn obwohl Spieler B den kausalen Rang für dieses Privileg erreicht hat, so hat Spieler A einen generell höheren Rang. Und das modifizieren von Privilegien von Gruppenmitglieder eines höheren Ranges ist nicht erlaubt. Gleichzeitig kann Spieler A sich das Recht nicht selbst vergeben, auch wenn der kausale Rang erreicht ist (oder sogar übertroffen). Denn man kann sich selber ein Privileg nur entziehen, aber nicht vergeben.
 Fall 2:<br>
 Nun versucht Spieler A das Privileg **'CAN_PROMOTE'** Spieler B zu vergeben. Da Spieler A das Privileg selber hat UND im Rang höher steht als Spieler B, kann Spieler A das Privileg vergeben, obwohl der Spieler B den kausalen Rang dafür nicht hat.<br>
 Bedeutung die kausale Rang ist dafür da, dass man das Recht, sofern man es selber hat, auch an andere Spieler vergeben kann. Damit kann man Gruppenmitglieder eines niedrigen Rang ein Privileg vergeben, welches sie aber nicht selbst weitergeben können.
 
 Kurze Anmerkung für das Befördern und Degradieren von Gruppenmitglieder.<br>
 Vorrausgesetzt man das Privileg dafür, kann man Spieler welchen über einem im Rang stehen weder befördern noch degradieren.<br>
-Spieler welche befördern können, können andere Gruppenmitglieder, welche im Rang unter ihnen stehen, nur bis zu ihrem eigenem Rang befördern.
-Heißt ein COUNCILMEMBER kann einen ADEPT auch nur maximal zu einem COUNCILMEMBER befördern.
+Spieler welche befördern/degradieren können, können andere Gruppenmitglieder, welche im Rang unter ihnen stehen, nur bis zu ihrem eigenem Rang befördern.
+Heißt ein COUNCILMEMBER kann einen ADEPT oder MEMBER auch nur maximal zu einem COUNCILMEMBER befördern.
 
 # Upkeep
 
