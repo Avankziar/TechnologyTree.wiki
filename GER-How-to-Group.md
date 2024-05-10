@@ -63,5 +63,20 @@ Spieler welche befördern/degradieren können, können andere Gruppenmitglieder,
 Heißt ein COUNCILMEMBER kann einen ADEPT oder MEMBER auch nur maximal zu einem COUNCILMEMBER befördern.
 
 # Upkeep
+Der Upkeep (dt. Unterhalt, auch genannt Wissensunterhalt) ist in zwei Dingen aufgeteilt.
+
+Beim Mitgliederunterhalt geht es darum, dass Mitglieder einer Gruppe, der Gruppe an sich TTExp täglich zahlen. Dieser Mitgliederunterhalt kann man auf zwei Arten steuern. Einmal durch den Ranggebundenen Mitgliederunterhalt, auch Standartunterhalt genannt. Dieser Unterhalt trifft immer dann zu, wenn Spieler innerhalb der Gruppe befördert/degradiert werden. Sowie beim beitreten in die Gruppe.<br>
+Die zweite Möglichkeit zum steuern ist durch den Spielergebundenen Mitgliederunterhalt. Dieser kann immer per Befehl auf jeden Spieler gesetzt werden. Bedenkt aber, wenn das bei zu vielen Mitglieder gemacht wird, kann es sein, dass man den Gruppenunterhalt nicht mehr halten kann.
+
+Beim Gruppenunterhalt geht es darum, dass die Gruppe selbst eine Art Abgabe an den "Server" leistet. Diese Mechanik kann man sich als Wissensbetrag vorstellen, der benötigt wird, dass angehäufte Level an Wissen zu halten. (Damit sind die [[GruppenLevel|GER-How-to-Group#level]] gemeint).
+
+Eine weitere Möglichkeit, TTExp in die Gruppe zu bekommen, ist es seine TTExp der Gruppe zu spenden. Dabei kann jeder Spieler jeder Gruppe, durch hinzufügen eines optionalen Gruppennamen am Ende des Befehls, seine TTExp spenden. Sollte ein Spieler in einer Gruppe sein sowie möchte er seine eigenen Gruppe spenden, so kann er den optionalen Gruppenname am Ende des Befehls sein lassen. 
+
+Nun wofür ist der ganze Unterhalt denn so interessant. Nun, das Plugin ermittelt den Gruppenunterhalt per Formel. Diesen Unterhalt wird per Config nun jeden Tag abgezogen. Sollte der Unterhalt nicht am Tag selber mit den Einnahmen des Mitgliederunterhalt bzw. mit dem auf dem Wissenkonto gelagerten TTExp nicht beglichen werden, wird die Gruppe auf einem Zähler um ein nach oben verschoben.<br>
+Sind dann eine X Anzahl an Tage auf diesem Zähler erreicht (Standart sind 7 Tage), verliert die Gruppe ein Gruppenlevel. Bedeutet, hatte die Gruppe das Level 5, hat sie danach nur noch 4. Der Zähler wird dann auf 0 zurück gesetzt.<br>
+Sollte innerhalb der Zeit, aber die Gruppe doch dann alles begleichen können, wird der Zähler um eins herunter genommen, bis die 0 wieder erreicht wurde.
 
 # Level
+Die Level (dt. Stufe, Ebene) bezeichnet den Stand der Gruppe.<br>
+Das Level einer Gruppe kann mehrere Dinge beeinflussen. Die Idee aber dahinter ist, dass dieser Wert als Zahl zu Formelberechnung bei den Anzahl der maximalen Spieler innerhalb der Gruppe, sowie der maximalen Anzahl der Spieler pro Rang herangenommen wird. Dazu kann er noch zu Kostenberechnung für das nächsthöhere Level, die Kosten zu Erforschung von Gruppentechnologien genommen werden sowie kann es für die Determinierung hinzugezogen werden, welche Technologien die Gruppe schon freischalten könnte.<br>
+Man kann also das Gruppenlevel als eine Art Stufensystem für Gruppentechnologien verstehen. Bspw. wenn eine Gruppe das nächsthöhere Level erreicht hat, kann es auf einmal neue Dinge freischalten. Aber auch genauso anderes herum, dass wenn es eine Stufe verliert, siehe [[Unterhalt|GER-How-to-Group#upkeep]], dass man aus bestimmten Technologien wieder heraus genommen wird (Tipp! Wenn in Gruppentechnologien bspw. temporäre Technologien etc. verbaut sind, laufen diese Vorteile beim Verlust eines Level eventuell nicht mehr aus, sondern können dann auch nicht erneuert werden).
