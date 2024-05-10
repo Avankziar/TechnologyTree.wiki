@@ -14,12 +14,12 @@ output:o_1:true
 output:o_2:true
 output:o_3:false
 ```
-Zeile 1: Es geht um eine Variabeldeklarierung. Man gibt an das **'a gleich true'** ist. Dabei ist **'true'** der Boolische Ausdruck für **'Wahr'**. Oder im Binären die 1.<bre
-Zeile 2: Ebenfalls eine Variabledeklarierung. Anderes als Zeile 1 ist hier ebenfalls **'b gleich true'**.<br>
-Zeile 3: Hier geht es um eine Abfragendeklaration. Man gibt an, dass **'Wenn a gleich true ist, dann geh weiter nach o_1'**.<br>
-Zeile 4: Abfragendeklaration. Man gibt an, dass **'Oder wenn b ungleich true ist, dann geh weiter nach 0_2'**. Das ! vor dem b ist immer eine Negation des Wertes ansich.<br>
-Zeile 5: Abschluss der Abfragendeklaration. Man gibt an **'Oder wenn nichts anderes zutrifft, dann gehe weiter nach o_3'**. Anmerkung! Man kann so viele **if** oder **elseif** Anweisungen geben wie man will, aber nur eine **else**!<br>
-Zeile 6 bis 8: Ausgabe. Hier wird nun angegeben, was welche Ausgabe dem Programm zurückgibt. Hier werden jeweils nur boolische Werte ausgegeben. Dies ist für die Technologien, Main und SubCategories der Normale Fall, weil bei denen immer ein **Wahr** oder **Unwahr** erwartet wird.
+* Zeile 1: Es geht um eine Variabeldeklarierung. Man gibt an das **'a gleich true'** ist. Dabei ist **'true'** der Boolische Ausdruck für **'Wahr'**. Oder im Binären die 1.
+* Zeile 2: Ebenfalls eine Variabledeklarierung. Anderes als Zeile 1 ist hier ebenfalls **'b gleich true'**.
+* Zeile 3: Hier geht es um eine Abfragendeklaration. Man gibt an, dass **'Wenn a gleich true ist, dann geh weiter nach o_1'**.
+* Zeile 4: Abfragendeklaration. Man gibt an, dass **'Oder wenn b ungleich true ist, dann geh weiter nach 0_2'**. Das ! vor dem b ist immer eine Negation des Wertes ansich.
+* Zeile 5: Abschluss der Abfragendeklaration. Man gibt an **'Oder wenn nichts anderes zutrifft, dann gehe weiter nach o_3'**. Anmerkung! Man kann so viele **if** oder **elseif** Anweisungen geben wie man will, aber nur eine **else**!
+* Zeile 6 bis 8: Ausgabe. Hier wird nun angegeben, was welche Ausgabe dem Programm zurückgibt. Hier werden jeweils nur boolische Werte ausgegeben. Dies ist für die Technologien, Main und SubCategories der Normale Fall, weil bei denen immer ein **Wahr** oder **Unwahr** erwartet wird.
 
 Folgendes ist für eine Variabeldeklaration möglich:
 * a:true => Ein boolischen Wert
