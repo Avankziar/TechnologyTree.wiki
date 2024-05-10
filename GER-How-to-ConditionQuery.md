@@ -22,12 +22,13 @@ output:o_3:false
 * Zeile 6 bis 8: Ausgabe. Hier wird nun angegeben, was welche Ausgabe dem Programm zurückgibt. Hier werden jeweils nur boolische Werte ausgegeben. Dies ist für die Technologien, Main und SubCategories der Normale Fall, weil bei denen immer ein **Wahr** oder **Unwahr** erwartet wird.
 
 Folgendes ist für eine Variabeldeklaration möglich:
-* a:true => Ein boolischen Wert
-* b:10:>:5 => Einen nummerischen Vergleich
-* c:Evan:eq:Todd => Einen Textvergleich
-* d:var1=sale-shop_creation_amount_:>:5 => Einen nummerischen Vergleich zwischen einer benutzerdefinierten externen Variabel und einer Zahl
-* e:var1=sale-shop_creation:==:true => Ein boolischer Vergleich zwischen einer benutzerdefinierten externen Variabel und einem boolischen Wert
-* f:hasresearchedtech,stone_I,1:==:true => Ein boolischer Vergleich zwischen einer benutzerdefinierten internen Variabel und einem boolischen Wert.
+```a:true => Ein boolischen Wert
+b:10:>:5 => Einen nummerischen Vergleich
+c:Evan:eq:Todd => Einen Textvergleich
+d:var1=sale-shop_creation_amount_:>:5 => Einen nummerischen Vergleich zwischen einer benutzerdefinierten externen Variabel und einer Zahl
+e:var1=sale-shop_creation:==:true => Ein boolischer Vergleich zwischen einer benutzerdefinierten externen Variabel und einem boolischen Wert
+f:hasresearchedtech,stone_I,1:==:true => Ein boolischer Vergleich zwischen einer benutzerdefinierten internen Variabel und einem boolischen Wert.
+```
 
 Das **'var1'** steht für den Benutzer der UUID 1. Oder anderes ausgedrückt, der zuerst angegebene Spieler. Meistens immer der Anwender selber.<br>
 Alles was nach dem = steht ist eine einzigartige vergebene Variabel, hier vom Sale Plugin. Diese Variabel werde von den externen Plugins über Mavec registriert und angewendet, so dass TT darauf auch zugreifen kann.
@@ -38,3 +39,28 @@ Was ganz einfach **'f ist gleich => true ist gleich true'** wäre. Und da wahr g
 `f:true`
 
 Weitere [[TT internen ConditionQuery Replacer|GER-How-to-ConditionQuery-Replacer]] (benutzerdefinierten Variabel) siehe hier.
+
+Es können auch Replacer von der (PlaceHolderAPI)[https://github.com/PlaceholderAPI/PlaceholderAPI] genommen werden. Bsp.:<br>
+```
+g:var1=%btm_home_amount%:>:5
+```
+Hier muss natürlich **immer** gewusst sein, welcher Wert (Zahl oder Text) raus kommt. Falls nicht gibt es einen Fehler.
+
+Auch möglich ist es, dass nicht nur bei ersten Wert ein 'var1' plus Replacer zu schalten. Mann kann auf beiden Seiten einen Replacer angeben:
+```
+h:var1=%btm_home_amount%:>:var1=%btm_warp_amount%
+```
+Hier vergleicht man die Anzahl der Homes die der Spieler besitzt mit der Anzahl an Warp im Besitz des Spielers. (Plugin BungeeTeleportManager)[https://github.com/Avankziar/BungeeTeleportManager/wiki]
+
+Sollten simple mathematische Formel benötig werden um einen Vergleich zu machen, so kann man dies auch tun:
+```
+i:var1=%raw_user_total_alltime%:>:var1=math=1000*60*60*24*5
+```
+Hier bezieht es sich auf die gesamte Spielzeit des Plugins (AfkRecord)[https://github.com/Avankziar/AfkRecord/wiki]. Diese Zahl wird in Millisekunden als "raue" Zahl ohne Formatierungen angegeben. Nun kann man die mathematische Formelberechnung nutzten um das für den Einsteller simple zu gestallten. Hier vergleicht man dann mit 5 Tagen.
+
+Was auch möglich ist, sind sogenannte Vanilla Werte des Spielers.<br>
+Dabei handelt es sich um Zustände oder Werte, mit der Spieler in Minecraft daherkommt. Diese sind in der (Tabelle)[https://github.com/Avankziar/ModifierAndValueEntryController/wiki/GER-ConditionQueryParser#conditionvariable] nachzulesen. Diese angegeben Begriffe sind auch reserviert, bedeutet diese können von keinem Plugin überschrieben werden. Bsp.:
+```
+j:var1=PlayerName:eq:Avankziar
+```
+Hier ein Textvergleich ob der Spielername gleich 'Avankziar' ist.
