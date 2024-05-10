@@ -40,7 +40,7 @@ Was ganz einfach **'f ist gleich => true ist gleich true'** wäre. Und da wahr g
 
 Weitere [[TT internen ConditionQuery Replacer|GER-How-to-ConditionQuery-Replacer]] (benutzerdefinierten Variabel) siehe hier.
 
-Es können auch Replacer von der (PlaceHolderAPI)[https://github.com/PlaceholderAPI/PlaceholderAPI] genommen werden. Bsp.:<br>
+Es können auch Replacer von der [PlaceHolderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI) genommen werden. Bsp.:<br>
 ```
 g:var1=%btm_home_amount%:>:5
 ```
@@ -50,16 +50,16 @@ Auch möglich ist es, dass nicht nur bei ersten Wert ein 'var1' plus Replacer zu
 ```
 h:var1=%btm_home_amount%:>:var1=%btm_warp_amount%
 ```
-Hier vergleicht man die Anzahl der Homes die der Spieler besitzt mit der Anzahl an Warp im Besitz des Spielers. (Plugin BungeeTeleportManager)[https://github.com/Avankziar/BungeeTeleportManager/wiki]
+Hier vergleicht man die Anzahl der Homes die der Spieler besitzt mit der Anzahl an Warp im Besitz des Spielers. [Plugin BungeeTeleportManager](https://github.com/Avankziar/BungeeTeleportManager/wiki)
 
 Sollten simple mathematische Formel benötig werden um einen Vergleich zu machen, so kann man dies auch tun:
 ```
 i:var1=%raw_user_total_alltime%:>:var1=math=1000*60*60*24*5
 ```
-Hier bezieht es sich auf die gesamte Spielzeit des Plugins (AfkRecord)[https://github.com/Avankziar/AfkRecord/wiki]. Diese Zahl wird in Millisekunden als "raue" Zahl ohne Formatierungen angegeben. Nun kann man die mathematische Formelberechnung nutzten um das für den Einsteller simple zu gestallten. Hier vergleicht man dann mit 5 Tagen.
+Hier bezieht es sich auf die gesamte Spielzeit des Plugins [AfkRecord](https://github.com/Avankziar/AfkRecord/wiki). Diese Zahl wird in Millisekunden als "raue" Zahl ohne Formatierungen angegeben. Nun kann man die mathematische Formelberechnung nutzten um das für den Einsteller simple zu gestallten. Hier vergleicht man dann mit 5 Tagen.
 
 Was auch möglich ist, sind sogenannte Vanilla Werte des Spielers.<br>
-Dabei handelt es sich um Zustände oder Werte, mit der Spieler in Minecraft daherkommt. Diese sind in der (Tabelle)[https://github.com/Avankziar/ModifierAndValueEntryController/wiki/GER-ConditionQueryParser#conditionvariable] nachzulesen. Diese angegeben Begriffe sind auch reserviert, bedeutet diese können von keinem Plugin überschrieben werden. Bsp.:
+Dabei handelt es sich um Zustände oder Werte, mit der Spieler in Minecraft daherkommt. Diese sind in der [Tabelle](https://github.com/Avankziar/ModifierAndValueEntryController/wiki/GER-ConditionQueryParser#conditionvariable) nachzulesen. Diese angegeben Begriffe sind auch reserviert, bedeutet diese können von keinem Plugin überschrieben werden. Bsp.:
 ```
 j:var1=PlayerName:eq:Avankziar
 ```
