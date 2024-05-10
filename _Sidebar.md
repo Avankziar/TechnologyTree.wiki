@@ -1,4 +1,6 @@
 Home [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
+Installation [[ENG|ENG-Installation]] [[GER|GER-Installation]]
+
 MainCategory [[ENG|ENG-MainCategory]] [[GER|GER-MainCategory]]<br>
 SubCategory [[ENG|ENG-SubCategory]] [[GER|GER-SubCategory]]<br>
 Technology [[ENG|ENG-Technology]] [[GER|GER-Technology]]<br>
