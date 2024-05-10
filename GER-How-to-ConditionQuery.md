@@ -44,7 +44,7 @@ Es können auch Replacer von der [PlaceHolderAPI](https://github.com/Placeholder
 ```
 g:var1=%btm_home_amount%:>:5
 ```
-Hier muss natürlich **immer** gewusst sein, welcher Wert (Zahl oder Text) raus kommt. Falls nicht gibt es einen Fehler.
+Hier muss natürlich **immer** gewusst sein, welcher Wert (Boolean true/false, Zahl oder Text) raus kommt. Falls nicht gibt es einen Fehler.
 
 Auch möglich ist es, dass nicht nur bei ersten Wert ein 'var1' plus Replacer zu schalten. Mann kann auf beiden Seiten einen Replacer angeben:
 ```
