@@ -1,9 +1,39 @@
 ConditionQuery (dt. Bedingungsabfrage) sind in TT eine Reihe an Anweisung als Text weche Anforderungen definieren.<br>
 Die Funktion geht auf das Plugin [ModifierAndValueEntyController (Mavec)](https://github.com/Avankziar/ModifierAndValueEntryController/wiki/GER-ConditionQueryParser) zurück, welche durch das Interface mit [InterfaceHub](https://github.com/Avankziar/InterfaceHub/wiki) kommuniziert. Beides ist somit absolut zu nutzten, oder falls vorhanden, eine Alternative zu Mavec zu finden.
 
-Die normalen Operatoren, in anderen Worten, die Vergleichsmöglichkeiten
+# Vergleichoperatoren
+Die normalen Operatoren, in anderen Worten, die (einfachen) Vergleichsmöglichkeiten werden als Text wie folgt geschrieben:
+```
+"Wert1:Vergleichoperation:Wert2"
+```
+Erklärungen zu Wert1 oder Wert2 siehe weiter [[unten|GER-How-to-ConditionQuery#variabeldeklaration]].
+Mögliche Vergleichsoperatoren sind:
+```
+Für Boolische(true/false) gelten:
+"==" für "gleich"
+"!=" für "ungleich"
+Beispiel: "true:==:false" gibt false(falsch) heraus.
 
+Für Numerische Werte(10 oder 10.1)(integer, long, float und double) gelten:
+"==" für gleich
+"!=" für ungleich
+">"  für Wert1 ist größer als Wert2
+"<"  für Wert1 ist kleiner als Wert2
+">=" für Wert1 ist größer oder gleich als Wert2
+"<=" für Wert1 ist kleiner oder gleich als Wert2
 
+Für Textwerte(Einzelne Zeichen, Wörter oder ganze Sätze) gelten:
+"eq"(equals)                      für gleich
+"neq"(not equals)                 für ungleich
+"eqic"(equalsIgnoreCase)          für gleich ungeachtet der Groß- und Kleinschreibung
+"neqic"(not equalsIgnoreCase)     für ungleich ungeachtet der Groß- und Kleinschreibung
+"cont"(contains)                  für enhält
+"ncont"(not contains)             für enthält nicht
+"contic"(containsIgnoreCase)      für enthält ungeachtet der Groß und Kleinschreibung
+"ncontic"(not containsIgnoreCase) für enthält nicht ungeachtet der Groß- und Kleinschreibung
+```
+
+# ConditionQuery
 Eine normale ConditionQuery ist wie folgt:
 ```
 a:true
@@ -22,6 +52,7 @@ output:o_3:false
 * Zeile 5: Abschluss der Abfragendeklaration. Man gibt an **'Oder wenn nichts anderes zutrifft(else), dann gehe weiter nach o_3'**. Anmerkung! Man kann so viele **if(Wenn)** oder **elseif(Oder wenn)** Anweisungen geben wie man will, aber nur eine **else(Oder sonst)**!
 * Zeile 6 bis 8: Ausgabe. Hier wird nun angegeben, was welche Ausgabe dem Programm zurückgibt. Hier werden jeweils nur boolische Werte ausgegeben. Dies ist für die Technologien, Main und SubCategories der Normale Fall, weil bei denen immer ein **Wahr** oder **Unwahr** erwartet wird.
 
+# Variabeldeklaration
 Folgendes ist für eine Variabeldeklaration möglich:
 ```a:true => Ein boolischen Wert
 b:10:>:5 => Einen nummerischen Vergleich
