@@ -10,6 +10,7 @@ How to<br>
 * * ConditionQuery Replacer [[ENG|ENG-How-to-ConditionQuery-Replacer]] [[GER|GER-How-to-ConditionQuery-Replacer]]
 * EventType [[ENG|ENG-How-to-EventType]] [[GER|GER-How-to-EventType]]
 * Items [[ENG|ENG-How-to-Items]] [[GER|GER-How-to-Items]]
+* * Lore Replacer [[ENG|ENG-How-to-Items#replacer]] [[GER|GER-How-to-Items#replacer]]
 * JobsReborn Exp Convert Import [[ENG|ENG-How-to-JobsReborn-Import]] [[GER|GER-How-to-JobsReborn-Import]]
 * Groups [[ENG|ENG-How-to-Group]] [[GER|GER-How-to-Group]]
 * PlayerAssociatedType [[ENG|ENG-How-to-PlayerAssociatedType]] [[GER|GER-How-to-PlayerAssociatedType]]
