@@ -18,7 +18,7 @@ Alle nachfolgenden Werte determinieren in Prozent, wieviel die Nicht-Teilnehmer 
 Nach dem alles abgelaufen ist, bekommen alle anwesenden Spieler eine Nachricht und es kann erneut gewählt werden.
 
 # Vorteile für Nicht-Teilnehmer
-Bitte folgt der Verlinkung um zu erfahren was mit den [[Vergütungen|GER-Technology#Vergütung]] auf sich hat.<br>
+Bitte folgt der Verlinkung um zu erfahren was mit den [[Vergütungen|GER-Technology#reward]] auf sich hat.<br>
 Sollte einer der Werte nicht in der Technologie-Datei stehen, wird immer 100.0 Prozent angenommen.<br>
 Folgende Werte sind einstellbar:
 * RewardUnlockableInteractionsInPercent => Für die UnlockableInteraction. Trifft auf alle dort getroffenen Vergütungen zu. Möglich von **0.0 bis 100.0 Prozent**.
