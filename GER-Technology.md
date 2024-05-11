@@ -27,6 +27,18 @@ Es gibt die folgenden Werte:
 * **BOOSTER** => Für temporäre Technologien, welches maximales Level 1 ist. Bedeutet, diese Art von Technologie kann nur einmal freigeschaltet werden, bis zu dem Zeitpunkt wo sie abläuft und wieder freigeschaltet werden kann. Anmerkung! Dieser TechnologyType hat nichts mit den [[Externen Booster|GER-Extern-Booster]] zu tun. Der TechnologyType ist nur eine Namesdeklaration, während die Extenern Booster einen Vor-/Nachteil als permanenten oder temporären Effekt auf Tätigkeitsbelohnungen haben.
 Anmerkung! Zu diesem Zeitpunkt gibt es keinen TechnologyType, welcher temporär und unbegrenzte Level hat.
 
+## EntryQueryStatus
+Um die nachfolgenden Bereiche des **RequirementToSee** oder des **RequirementToResearch** zu verstehen, kurz die Erklärung was was bedeutet.<br>
+Bei den Technologien gibt es einen Wert welcher sich EntryQueryStatus nennt. Dieser wird hauptsächlich in der Datenbank genutzt.<br>
+Er wird genutzt, damit das Plugin weiß, welcher Spieler schonmal welche Kategorie oder Technologie gesehen, erforschen kann oder erforscht hat. Dieser Wert hat auch großen Einfluss darauf, dass Abkürzungen in der Logik genommen werden kann, damit aufwendigere Prozesse nicht wieder und wieder laufen müssen wenn die GUI aufgerufen wird.<br>
+Dieser hat folgende Werte:
+* CANNOT_SEE_IT => Der Spieler hat die Anforderungen(ConditionQuery) nicht erfüllt um die Kategorie/Technologie sehen zu können..
+* CAN_SEE_IT => Der Spieler hat die Anforderungen erfüllt um die Katergorie/Technologie sehen zu können, aber er hat die Anforderungen nicht erfüllt um diese erforschen/freischalten zu können.
+* CAN_RESEARCH_IT => Der Spieler hat die Anforderung erfüllt um die Technologie erforschen/freischalten zu können. Hat dies nur nicht getan.
+* HAVE_RESEARCHED_IT => Der Spieler hat die Technologie erforscht/freigeschaltet.
+
+Aus diesen Werten kann man nun ableiten, in welchen der nachfolgenden Abschnitte man sich befindet.
+
 ## RequirementToSee
 Der Part mit dem Pfad **'RequirementToSee'** gehört zu den Bestimmungen, welche genommen wird, wenn der Spieler das aktuelle Technology Level nicht erforscht hat. Diese soll nun determinieren, ob die Technology im GUI überhaupt vom Spieler gesehen werden kann.<br>
 Folgende Pfade gehören in diesem Part zum allgemeinen Teil:
@@ -38,11 +50,39 @@ Dieser Teil gehört zu dem Bereich, welcher dem Spieler nur angezeigt wird, wenn
 Die folgenden Pfade in der Datei mit dem Pfad **'ItemIfYouCannotSee'** inbegriffen, determinieren, wie das Item aussieht. Diese Einstellungen sind [[hier|GER-How-to-Items]] nachzulesen.
 
 ### To See
-Der 
+Dieser Teil gehört immer noch zum gleichen Bereich, wo das Plugin determiniert ob der Spieler, die Technology sehen kann. Jedoch geht es hier darum, dass der Spieler schon die Technology sehen kann, aber nicht erforschen kann.
+Die folgenden Pfade in der Datei mit dem Pfad **'ItemIfYouCanSee'** inbegriffen, determineieren, wie das Item aussieht. Diese Einstellungen sind [[hier|GER-How-to-Items]] nachzulesen.
 
-## To Research
+## RequirementToResearch
+Dieser Bereich gilt dem, ob der Spieler die Technology erforschen/freischalten kann.
+* **'[[ConditionQuery|GER-How-to-ConditionQuery]]'** => Ist hier nun zu Bestimmung, ob der Spieler, welcher zwar die Technology schon sehen kann, auch diese freischalten könnte.
 
-## Researched
+### Kosten
+Da es nun darum geht, dass der Spieler möglicherweise Technologien freischalten könnte, können auch nun Kosten für die Freischaltung determiniert werden-
+* **'Costs.TTExp'** => Sind die Kosten als Formel oder Gleitkommazahl(Bspw. 15.68), welche für die Kosten der TTExp stehen. Dabei sind TTExp die internen Exp für das TT Plugin.
+* **'Costs.VanillaExp'** => Sind die Kosten als Formel oder Ganzzahl(Bspw. 15), welche für die Kosten der Vanilla Exp stehen. Gemeint sind die Minecraft vanilla Exp. Welche man bspw. durch das Töten von Mobs bekommt etc.
+* **'Costs.Money'** => Sind die Kosten als Formel oder Gleitkommazahl(BSpw. 15.68), welche für der Kosten in einer Währung stehen.
+* **'Costs.Material'** => Sind die Kosten als Formel oder Ganzzahl mit dem jeweiligen Material. Di
+Anzumerken ist, dass die Kosten pro Level anzugeben sind. Ein Beispiel wäre:
+```
+Costs:
+  TTExp:
+    1: '100 * techlev + 50 * techacq + 25 * solo_researched_totaltech' #Für die Freischaltung von Level 1
+    2: '100 * techlev + 50 * techacq + 25 * solo_researched_totaltech' #Für die Freischaltung von Level 2
+```
+Auch kann man natürlich für alle Level immer das gleiche angeben. Auch sind einfach nur Zahlen auch vollkommen in Ordnung, nur müssen diese Zahlen als Text in der Datei stehen. Bedeutet bspw.:
+```
+Costs:
+  TTExp:
+    1: '12500.0' #Hier bei TTExp eine Kommazahl
+  VanillaExp:
+    2: '12500' #Hier bei VanillaExp eine Ganzzahl
+```
+Der Unterschied, warum bei VanillaExp eine Ganzzahl anzugeben ist, ist Minecraft ansich. Denn Minecraft handhabt diese Exp als Ganzzahl. Sowie bei Materialien soll es klar sein, dass man nicht "halbe" Items abgeben kann.
+Alle hier angegeben Formel 
+
+### To Research
+### Researched
 
 ## Reward
 
