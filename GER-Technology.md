@@ -6,7 +6,7 @@ Technologien werden per Yaml-Datei-Format erstellt.
 # Datei-Informationen
 ## Base
 Als Basisinformation einer Technology gelten folgende Werte:
-* Interner Name => Dies ist der Dateiname an sich. Ohne Leerzeichen!
+* Interner Name => Dies ist der Dateiname an sich(Also kein Pfad innerhalb der Datei!). Ohne Leerzeichen!
 * **'Displayname'** => Ist der Pfad zu Anzeigename. Dieser wird als Wert für Befehle oder Chat benutzt.
 * **'MaximalTechnologyLevelToResearch'** => Ist das maximale Level der Technology.
 * **'PlayerAssociatedType'** => Der [[PlayerAssociatedType|GER-How-to-PlayerAssociatedType]] bestimmt, zu welchem Technologiebaum die Technologie gehört.
@@ -27,9 +27,18 @@ Es gibt die folgenden Werte:
 * **BOOSTER** => Für temporäre Technologien, welches maximales Level 1 ist. Bedeutet, diese Art von Technologie kann nur einmal freigeschaltet werden, bis zu dem Zeitpunkt wo sie abläuft und wieder freigeschaltet werden kann. Anmerkung! Dieser TechnologyType hat nichts mit den [[Externen Booster|GER-Extern-Booster]] zu tun. Der TechnologyType ist nur eine Namesdeklaration, während die Extenern Booster einen Vor-/Nachteil als permanenten oder temporären Effekt auf Tätigkeitsbelohnungen haben.
 Anmerkung! Zu diesem Zeitpunkt gibt es keinen TechnologyType, welcher temporär und unbegrenzte Level hat.
 
-## Not See
+## RequirementToSee
+Der Part mit dem Pfad **'RequirementToSee'** gehört zu den Bestimmungen, welche genommen wird, wenn der Spieler das aktuelle Technology Level nicht erforscht hat. Diese soll nun determinieren, ob die Technology im GUI überhaupt vom Spieler gesehen werden kann.<br>
+Folgende Pfade gehören in diesem Part zum allgemeinen Teil:
+* **'ShowDifferentItemIfYouNormallyDontSeeIt'** => Ein Boolischer Wert (**true/false**), welcher bestimmt, ob der Spieler, falls er die Technology **nicht** sehen kann, dass ihm stattdessen ein andere Item angezeigt werden soll.
+* **'[[ConditionQuery|GER-How-to-ConditionQuery]]'** => Ist die Anweisung in Textform, welche determiniert ob der Spieler diese Technology in der GUI sehen kann.
 
-## To See
+### NotSee 
+Dieser Teil gehört zu dem Bereich, welcher dem Spieler nur angezeigt wird, wenn er es eigentlich es nicht sehen kann, ihm stattdessen aber ein anderes Item als Info in der GUI angezeigt wird.<br>
+Die folgenden Pfade in der Datei mit dem Pfad **'ItemIfYouCannotSee'** inbegriffen, determinieren, wie das Item aussieht. Diese Einstellungen sind [[hier|GER-How-to-Items]] nachzulesen.
+
+### To See
+Der 
 
 ## To Research
 
