@@ -15,6 +15,7 @@ How to<br>
 * PlayerAssociatedType [[ENG|ENG-How-to-PlayerAssociatedType]] [[GER|GER-How-to-PlayerAssociatedType]]
 
 Mechanics
+* ExternBooster [[ENG|ENG-Extern-Booster]] [[GER|GER-Extern-Booster]]
 * Globalpoll [[ENG|ENG-Globalpoll]] [[GER|GER-Globalpoll]]
 * Placed Blocks [[ENG|ENG-Placed-Blocks]] [[GER|GER-Placed-Blocks]]
 * Registered Blocks [[ENG|ENG-Registered-Blocks]] [[GER|GER-Registered-Blocks]]
