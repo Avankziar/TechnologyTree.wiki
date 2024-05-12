@@ -4,7 +4,8 @@ Installation [[ENG|ENG-Installation]] [[GER|GER-Installation]]
 MainCategory [[ENG|ENG-MainCategory]] [[GER|GER-MainCategory]]<br>
 SubCategory [[ENG|ENG-SubCategory]] [[GER|GER-SubCategory]]<br>
 Technology [[ENG|ENG-Technology]] [[GER|GER-Technology]]
-* [[ENG|ENG-Onetime-Reward]] [[GER|GER-Onetime-Reward]]
+* One Time Reward [[ENG|ENG-Onetime-Reward]] [[GER|GER-Onetime-Reward]]
+* Activity Reward
 
 How to<br>
 * ConditionQuery [[ENG|ENG-How-to-ConditionQuery]] [[GER|GER-How-to-ConditionQuery]]
