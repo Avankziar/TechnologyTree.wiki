@@ -58,11 +58,11 @@ Dieser Bereich gilt dem, ob der Spieler die Technology erforschen/freischalten k
 * **'[[ConditionQuery|GER-How-to-ConditionQuery]]'** => Ist hier nun zu Bestimmung, ob der Spieler, welcher zwar die Technology schon sehen kann, auch diese freischalten könnte.
 
 ### Kosten
-Da es nun darum geht, dass der Spieler möglicherweise Technologien freischalten könnte, können auch nun Kosten für die Freischaltung determiniert werden-
+Da es nun darum geht, dass der Spieler möglicherweise Technologien freischalten könnte, können auch nun Kosten für die Freischaltung determiniert werden.
 * **'Costs.TTExp'** => Sind die Kosten als Formel oder Gleitkommazahl(Bspw. 15.68), welche für die Kosten der TTExp stehen. Dabei sind TTExp die internen Exp für das TT Plugin.
 * **'Costs.VanillaExp'** => Sind die Kosten als Formel oder Ganzzahl(Bspw. 15), welche für die Kosten der Vanilla Exp stehen. Gemeint sind die Minecraft vanilla Exp. Welche man bspw. durch das Töten von Mobs bekommt etc.
 * **'Costs.Money'** => Sind die Kosten als Formel oder Gleitkommazahl(BSpw. 15.68), welche für der Kosten in einer Währung stehen.
-* **'Costs.Material'** => Sind die Kosten als Formel oder Ganzzahl mit dem jeweiligen Material. Di
+* **'Costs.Material'** => Sind die Kosten als Formel oder Ganzzahl mit dem jeweiligen Material. Die Formel oder Ganzzahl wird nach dem ';' geschrieben.
 Anzumerken ist, dass die Kosten pro Level anzugeben sind. Ein Beispiel wäre:
 ```
 Costs:
@@ -78,12 +78,29 @@ Costs:
   VanillaExp:
     2: '12500' #Hier bei VanillaExp eine Ganzzahl
 ```
-Der Unterschied, warum bei VanillaExp eine Ganzzahl anzugeben ist, ist Minecraft ansich. Denn Minecraft handhabt diese Exp als Ganzzahl. Sowie bei Materialien soll es klar sein, dass man nicht "halbe" Items abgeben kann.
-Alle hier angegeben Formel 
+Der Unterschied, warum bei VanillaExp eine Ganzzahl anzugeben ist, ist Minecraft an sich. Denn Minecraft handhabt diese Exp als Ganzzahl. Sowie bei Materialien soll es klar sein, dass man nicht "halbe" Items abgeben kann.
+Alle hier angegeben Formel können folgende Replacer beinhalten:
+* techlev => Technologielevel, welches man freischalten möchte
+* techacq => Technologielevel, welches man schon freigeschaltet hat
+* solo_researched_totaltech => Anzahl aller freigeschalteten SOLO Technologien
+* group_researched_totaltech => Anzahl aller freigeschalteten GROUP Technologien(Wenn man in keiner Gruppe ist, ist es gleich 0)
+* global_researched_totaltech => Anzahl aller freigeschalteten GLOBAL Technologien
+* group_level => Gruppenlevel der zugehörigen Gruppe(Wenn man in keiner Gruppe ist, ist es gleich 0)
+* group_memberamount => Momentane Anzahl an Spieler in der zugehörigen Gruppe(Wenn man in keiner Gruppe ist, ist es gleich 0)
+* group_membertotalamount => Maximale mögliche Anzahl an Spieler in der zugehörigen Gruppe(Wenn man in keiner Gruppe ist, ist es gleich 0)
 
 ### To Research
+Der Bereich mit dem Pfad **'RequirementToResearch'** ist für das erforschen/freischalten zuständig.<br>
+Dabei wird unter **'IfYouCanResearchIt'** pro zu erforschendem Level definiert, wie das GUI-Item aussehen soll. Bedeutet wenn bspw. **'IfYouCanResearchIt.1'** dort als Pfad steht, ist dies das Item für das erste Level der Technologie. Wie Items einzustellen sind kann [[hier|GER-How-to-Items]] nachgelesen werden.
+
 ### Researched
+Unter dem gleiche Pfad **'RequirementToResearch'**, aber dem anderen unterliegenden Pfad **'ItemIfYouHaveResearchedIt'** wird alles deklariert, wie das Item aussehen soll, wenn der Spieler alle Level in der Technologie erforscht hat.
 
 ## Reward
+Unter Belohnungen versteht man zwei Dinge. Einmal die Belohnungen welche bei der Erforschung/Freischaltung einmal ausgegeben werden und die Belohnung per Tätigkeit verteilt werden.
 
+### Onetime Reward
+
+### Activity Reward
+ 
 ## Database Stuff
