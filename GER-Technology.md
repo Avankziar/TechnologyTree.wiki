@@ -180,7 +180,34 @@ Als letztes sei zu erwähnen, dass es auch Rezept gibt (Im Jargon sind das Craft
 Zusätzlich zu diesen einzelnen Rezepten, sind auch alle Rezepte, die für das Modifizieren von Rüstungsteilen auf Schmiedetischen sind(IM Jargon SmithingTrimRecipe), auch nicht modifizierbar oder berührbar. Quasi nur Vanilla. 
 
 #### EnchantmentOffers
+EnchantmentOffers (dt. Verzauberungsangebote) ist die Anzahl an möglichen Verzauberungsangebote an einem Verzauberungstisch bis zu einem Maximum von 3.<br>
+Bedeutet, wenn der Spieler noch keine EnchantmentOffer als Belohnung bekommen hat, kann er ungeachtet dessen, ob der mit dem Verzauberungstisch interagieren kann, keine Verzauberung auswählen, weil keine Angeboten wird. Hat er dagegen bspw. ein EnchantmentOffer, wird das oberste Verzauberungsangebot "freigeschaltet" bzw. angeboten. Bspw.:
+```
+Rewards:
+  UnlockableEnchantmentOffers:
+    '1':
+    - '1'
+```
+
 #### Enchantments
+Enchantments (dt. Verzauberung) sind die Verzauberung, welche auf die Rüstungen und/oder Werkzeuge etc. platziert werden.<br>
+Bedeutet, hier wird determiniert, welche Verzauberung per Verzauberungstisch auf dem zu verzauberten Item platziert werden kann. Sofern man mit dem Verzauberungstisch interagieren kann und mindestens ein Verzauberungsangebot besitzt.
+```
+Rewards:
+  UnlockableEnchantments:
+    '1':
+    - WOODEN_AXE:efficiency
+    - WOODEN_HOE:efficiency
+    - WOODEN_SHOVEL:efficiency
+    - WOODEN_PICKAXE:efficiency
+    '2':
+    - STONE_AXE:efficiency
+    - STONE_HOE:efficiency
+    - STONE_SHOVEL:efficiency
+    - STONE_PICKAXE:efficiency
+```
+Wieder wird pro Technologielevel unterschieden. Auch wird hier unterschieden, welches Werkzeug/Waffe/Rüstung etc. welche Verzauberung erhalten kann. Was keine Rolle spielt ist, ist welches Level die Verzauberung hinterher hat.
+
 #### Command
 #### Item
 #### Modifier
