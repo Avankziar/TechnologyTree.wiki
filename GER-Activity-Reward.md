@@ -1,1 +1,0 @@
-Activity Reward (dt. Tätigkeitsbelohnung)
