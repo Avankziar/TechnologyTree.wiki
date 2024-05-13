@@ -94,6 +94,8 @@ Dabei wird unter **'IfYouCanResearchIt'** pro zu erforschendem Level definiert, 
 ### Researched
 Unter dem gleiche Pfad **'RequirementToResearch'**, aber dem anderen unterliegenden Pfad **'ItemIfYouHaveResearchedIt'** wird alles deklariert, wie das Item aussehen soll, wenn der Spieler alle Level in der Technologie erforscht hat.
 
+***
+
 ## Reward
 Unter Belohnungen versteht man zwei Dinge. Einmal die Belohnungen welche bei der Erforschung/Freischaltung einmal ausgegeben werden und die Belohnung per Tätigkeit verteilt werden. Alles wird unter dem Pfad **'Rewards'** angegeben.
 
