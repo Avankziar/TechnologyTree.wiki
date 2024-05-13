@@ -4,6 +4,7 @@ Installation [[ENG|ENG-Installation]] [[GER|GER-Installation]]
 MainCategory [[ENG|ENG-MainCategory]] [[GER|GER-MainCategory]]<br>
 SubCategory [[ENG|ENG-SubCategory]] [[GER|GER-SubCategory]]<br>
 Technology [[ENG|ENG-Technology]] [[GER|GER-Technology]]
+* ToSee & ToResearch [[ENG|ENG-Technology#entryquerystatus]] [[GER|GER-Technology#entryquerystatus]]
 * One Time Reward [[ENG|EN-Technology#onetime-reward]] [[GER|GER-Technology#onetime-reward]]
 * * Recipe [[ENG|ENG-Technology#recipes]] [[GER|GER-Technology#recipes]]
 * Activity Reward [[ENG|ENG-Technology#activity-reward]] [[GER|GER-Technology#activity-reward]]
