@@ -6,7 +6,7 @@ SubCategory [[ENG|ENG-SubCategory]] [[GER|GER-SubCategory]]<br>
 Technology [[ENG|ENG-Technology]] [[GER|GER-Technology]]
 * One Time Reward [[ENG|EN-Technology#onetime-reward]] [[GER|GER-Technology#onetime-reward]]
 * * Recipe [[ENG|ENG-Technology#recipes]] [[GER|GER-Technology#recipes]]
-* Activity Reward [[ENG|ENG-Activity-Reward]] [[GER|GER-Activity-Reward]]
+* Activity Reward [[ENG|ENG-Technology#activity-reward]] [[GER|GER-Technology#activity-reward]]
 
 How to<br>
 * ConditionQuery [[ENG|ENG-How-to-ConditionQuery]] [[GER|GER-How-to-ConditionQuery]]
