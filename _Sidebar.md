@@ -18,6 +18,7 @@ How to<br>
 * JobsReborn Exp Convert Import [[ENG|ENG-How-to-JobsReborn-Import]] [[GER|GER-How-to-JobsReborn-Import]]
 * Groups [[ENG|ENG-How-to-Group]] [[GER|GER-How-to-Group]]
 * PlayerAssociatedType [[ENG|ENG-How-to-PlayerAssociatedType]] [[GER|GER-How-to-PlayerAssociatedType]]
+* ToolType [[ENG|ENG-How-to-ToolType]] [[GER|GER-How-to-ToolType]]
 
 Mechanics
 * ExternBooster [[ENG|ENG-Extern-Booster]] [[GER|GER-Extern-Booster]]
