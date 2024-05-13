@@ -179,6 +179,13 @@ Als letztes sei zu erwähnen, dass es auch Rezept gibt (Im Jargon sind das Craft
 * shulker_box_coloring
 Zusätzlich zu diesen einzelnen Rezepten, sind auch alle Rezepte, die für das Modifizieren von Rüstungsteilen auf Schmiedetischen sind(IM Jargon SmithingTrimRecipe), auch nicht modifizierbar oder berührbar. Quasi nur Vanilla. 
 
+#### EnchantmentOffers
+#### Enchantments
+#### Command
+#### Item
+#### Modifier
+#### ValueEntry
+
 ### Activity Reward
  
-## Database Stuff
+# Database Stuff
