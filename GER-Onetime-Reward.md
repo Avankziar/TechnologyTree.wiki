@@ -1,1 +1,0 @@
-Onetime Reward (dt. Einmalige Belohnung) 
