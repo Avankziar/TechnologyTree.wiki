@@ -206,13 +206,69 @@ Rewards:
     - STONE_SHOVEL:efficiency
     - STONE_PICKAXE:efficiency
 ```
-Wieder wird pro Technologielevel unterschieden. Auch wird hier unterschieden, welches Werkzeug/Waffe/Rüstung etc. welche Verzauberung erhalten kann. Was keine Rolle spielt ist, ist welches Level die Verzauberung hinterher hat.
+Wieder wird pro Technologielevel unterschieden. Auch wird hier unterschieden, welches Werkzeug/Waffe/Rüstung (Material) etc. welche Verzauberung erhalten kann. Was keine Rolle spielt ist, ist welches Level die Verzauberung hinterher hat.
+
+Sollte man noch **keine** Verzauberung auf Item platzieren können, so wird automatisch der **Fluch des Verschwindens** angegeben.<br>
+Wenn dann verzaubert wird, werden alle Verzauberungen, welche theoretisch platziert werden sollen gecheckt, ob der Spieler diese auch erhalten kann. Wenn nicht, werden diese entfernt.
 
 #### Command
+Command (dt. Befehl) ist eine Anweisung, welche Befehle beim Freischalten der Technologien ausgeführt werden sollen. Auch wieder per Technologielevel aufgetrennt.
+```
+Rewards:
+  Command:
+  '1':
+   - spigot:int:warp %player% %value%
+   - bungee:double:warp %player% %value%
+```
+Folgende Bedeutungen existieren:
+* Zeile 1 deutet darauf hin, dass es ein Befehl für die Spigot Ebene ist. Dazu das `int` weißt darauf hin, dass für den Replacer %value% eine Ganzzahl zu nutzen ist. Es wird dabei immer abgrunden auf die untere nächste Ganzzahl. Aus bspw. 15.889 wird 15.
+* Zeile 2 deutet darauf hin, dass es ein Befehl für die Bungee Ebene ist. Dazu das `double` weiß darauf hin, dass für den Replacer %value% eine Gleitkommazahl erwartet wird. Bspw. 15.889 etc.
+Es ist anzumerken dass es **immer** ein Konsolebefehl ist. Sonst könnte es ja jeder Spieler immer ausführen.
+
 #### Item
+Beim Item wird einfach das deklarierte Item-Datei im Item-Ordner gesucht und mit der Anzahl verrechnet und dem Spieler gegeben. Sollte der Spieler ein volles Inventar haben, wird der Rest einfach gedroppt.
+```
+Rewards:
+   Item:
+     1:
+     - sword_y:64
+```
+Bedeutet hier, die Datei mit dem Namen **'sword_y'** wird gesucht und mit einer Anzahl von 64 mal dem Spieler gegeben. Es sollte nur mit dem Material MaxStack gearbeitet werden. Aka für Eier nicht mehr al 16 Stück oder Erde nicht mehr als 64 Stück.
+
 #### Modifier
+_Erklärung folgt..._
+
 #### ValueEntry
+_Erklärung folgt..._
 
 ### Activity Reward
- 
+Activity Reward (dt. Tätigkeitsbelohnungen) sind Belohnungen, welche für das Ausführen von Tätigkeiten mit speziellem Werkzeug auf einem speziellen Block/Mob ausgeführt werden.
+
+#### Interactions
+Interactions (dt. Interaktionen) sind im eigentlichen Sinn der größte Teil dieser Tätigkeitsbelohnungen. Sie determinieren, wieviel TTExp, VanillaExp, Geld und ausgeführte Befehle für welche Tätigkeit mit welchen Material/Mob und mit welchem Werkzeug ausgeführt werden. Wenn im Zuge dieser und der nachfolgenden Erklärungen von Werkzeug gesprochen wird, meint man die [[ToolType|GER-How-to-ToolType]].<br>
+Folgende Deklarierungsform muss eingehalten werden. Jeder Abschnitt wird durch ein **:** (Doppelpunkt) getrennt. Die ersten drei Werte sind **nicht optional** und **müssen in exakt dieser Reihenfolge** aufgeschrieben sein:
+* [[EventType|GER-How-to-EventType]] => Die Tätigkeit an sich. Oder anderes gesagt, was wird gemacht.
+* Blockmaterial => Welcher Blockmaterial für die Tätigkeit gemeint ist. **Falls es sich um ein Mob handelt**, wird dieser Teil als **null** (das Wort, nicht die Zahl) deklariert.
+* EntityType => Welches Mob für die Tätigkeit gemeint ist. **Falls es sich um ein Block handelt**, wird dieser Teil als **null** (das Wort, nicht die Zahl) deklariert.
+Nach diesen drei Werten sind alle nachfolgenden Wert **optional**. Die Reihenfolge ist ebenso egal:
+* [[ToolType|GER-How-to-ToolType]] => Welches Werkzeug in dieser Tätigkeit mit inbegriffen ist. Falls das Item, was gemeint ist, nicht in der ToolType Liste aufkommt ist immer **HAND** gemeint.
+* CanAccess => Beschreibt den Wahrheitswert für einen Zugriff. Dieser Wert wird nur bei einer Negation wichtig. Da er sonst, selber wenn er nicht aufgeschrieben ist immer **true** ist. (Man kann ihn aber natürlich zu Verdeutlichung auch aufschrieben)
+* TTExp => Die zu erhalten TTExp bei einer erfolgreichen Ausführung. Man merkt an, dass für TTExp, VanillaExp, Geld und Befehle alle Werte sind mit anderen Belohnungen exakt gleichen Typus Additional verhalten. Aka wenn in einer anderen Technologie diese exakten Werte nochmal vorkommen, wird beide zusammen gezählt als Belohnung.
+* VanillaExp => Geschrieben als **vaexp**. Die zu erhaltenen Vanilla Exp bei erfolgreicher Ausführung.
+* Geld => Hier wird in Währungen unterschieden. Dabei wird der Term **'vault'** für eine Vault Economy Plugin benutzt. Für eine IFH Economy Plugin kann dann bspw. **'dollar'** oder ähnliches genommen werden. Aka wie der Interne Name der Währung ist. Wenn **'default'** genommen wird, wird die Standart Währung im IFH System genommen.
+* Befehle => Hier wird nicht nur welcher Befehl es ist deklariert, sondern auch noch ob er für Spigot oder Bungeecord ist und wieviel der Wert ingesamt ist.
+Hier folgt nun ein Beispiel mit allen möglichen Angaben:
+```
+Rewards:
+  UnlockableInteractions:
+    1:
+    - BREAKING:DIRT:null:tool=HAND:canAccess=true:ttexp=0.5:vaexp=20:vault=1.0:cmd=spigot,int,give %player% DIAMOND %value%=1.0
+    - KILLING:null:COW:tool=WOODEN_SWORD:canAccess=true:ttexp=1.23:vaexp=1:default=1.0
+```
+* In der Zeile 1 soll man Erde (DIRT) abbauen (BREAKING) mit der Hand (HAND). Man bekommt dafür 0.5 TTExp, 20 VanillaExp, 1 Geld im Vault Währungssystem sowie soll für Spigot ein /give Avankziar DIAMOND 1 aufgeführt werden. Das **int** weißt auf eine Ganzzahl hin.
+* In der Zeile 2 soll man Kühe (COW) töten (KILLING) mit einem und nur einem Holzschwert (WOODEN_SWORD). Es gibt 1.23 TTExp, 1 Vanilla Exp und IFH Standart Währung von 1.0 Geld.
+
+#### DropChance
+#### SilkTouch DropChance
+
 # Database Stuff
