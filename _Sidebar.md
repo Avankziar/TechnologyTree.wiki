@@ -5,6 +5,7 @@ MainCategory [[ENG|ENG-MainCategory]] [[GER|GER-MainCategory]]<br>
 SubCategory [[ENG|ENG-SubCategory]] [[GER|GER-SubCategory]]<br>
 Technology [[ENG|ENG-Technology]] [[GER|GER-Technology]]
 * One Time Reward [[ENG|ENG-Onetime-Reward]] [[GER|GER-Onetime-Reward]]
+* * Recipe [[ENG|GER-Technology#recipes]] [[GER|GER-Technology#recipes]]
 * Activity Reward [[ENG|ENG-Activity-Reward]] [[GER|GER-Activity-Reward]]
 
 How to<br>
