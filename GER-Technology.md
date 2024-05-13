@@ -1,8 +1,6 @@
 Technology (dt. Technologie) ist eine Sammlung an Informationen. Diese bestimmen bspw. was in einer GUI angezeigt wird, welche Vor-/Nachteile man erhält etc. Die Technology ist einer [[SubCategory|GER-SubCategory]] untergeordnet.<br>
 Technologien werden per Yaml-Datei-Format erstellt.
 
-* **''** => 
-
 # Datei-Informationen
 ## Base
 Als Basisinformation einer Technology gelten folgende Werte:
@@ -97,9 +95,12 @@ Dabei wird unter **'IfYouCanResearchIt'** pro zu erforschendem Level definiert, 
 Unter dem gleiche Pfad **'RequirementToResearch'**, aber dem anderen unterliegenden Pfad **'ItemIfYouHaveResearchedIt'** wird alles deklariert, wie das Item aussehen soll, wenn der Spieler alle Level in der Technologie erforscht hat.
 
 ## Reward
-Unter Belohnungen versteht man zwei Dinge. Einmal die Belohnungen welche bei der Erforschung/Freischaltung einmal ausgegeben werden und die Belohnung per Tätigkeit verteilt werden.
+Unter Belohnungen versteht man zwei Dinge. Einmal die Belohnungen welche bei der Erforschung/Freischaltung einmal ausgegeben werden und die Belohnung per Tätigkeit verteilt werden. Alles wird unter dem Pfad **'Rewards'** angegeben.
 
 ### Onetime Reward
+Unter den einmaligen Belohnungen, sind die Belohnungen zu verstehen, die alleine beim Freischalten der Technologie aufkommen. Darunter zählt folgendes:
+
+#### Recipes
 
 ### Activity Reward
  
