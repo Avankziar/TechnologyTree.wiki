@@ -101,6 +101,81 @@ Unter Belohnungen versteht man zwei Dinge. Einmal die Belohnungen welche bei der
 Unter den einmaligen Belohnungen, sind die Belohnungen zu verstehen, die alleine beim Freischalten der Technologie aufkommen. Darunter zählt folgendes:
 
 #### Recipes
+Recipes (dt. Rezepte) sind die normalen Minecraft Rezepte, welche bspw. beim Crafting oder Brennen in Öfen Verwendung finden.<br>
+Das Plugin handelt die Rezepte so (Standarteinstellung), als würde der Spieler kein einziges Rezept kennen. Und es verhindert auch aktiv, dass der Spieler Rezepte anwenden kann, wenn er nicht kennt(Vom Plugin aus gesehen).<br<
+Folgende Rezepttypen gibt es:
+* SHAPED => Gehört zu den Craftingrezepten in einem 2*2 oder 3*3 Raster, wobei hier die Position aller Eduktmaterialien festgeschrieben sind. Spitzhacke
+* SHAPELESS => Gehört zu den Craftingrezepten in einem 2*2 oder 3*3 Raster, wobei hier die Position aller Eduktmaterialien **nicht** festgeschrieben sind. Bsp.: Feuerzeug
+* CAMPFIRE => Gehört zu den Kochrezepten, wo man ein einem Lagerfeuer die Items kocht.
+* FURNACE => Gehört zu den Kochrezepten, wo man in einem normalen Ofen die Items kocht/schmelzt etc.
+* SMOKING => Gehört zu den Kochrezepten, wo man in einem Räucherofen die Items kocht.
+* BLASTING => Gehört zu den Kochrezepten, wo man in einem Schmelzofen die Items schmilzt.
+* SMITHING => Gehört zu den Schmiederezepten, wo man an einem Schmiedetisch die Item schmiedet.
+* STONECUTTING => Gehört zu den Steinsägerezepten.
+* ANVIL => Gehört zu den Ambossrezepten.
+* BREWING => Gehört zu den Braurezepten.
+* ENCHANTING => Gehört zu den Verzauberungrezpten.
+* GRINDING => Gehört zu den Schleifsteinrezepten.
+
+Nun ist Rezept nicht gleich Rezept. In Minecraft gibt es als Code **tatsächliche** Rezepte. Zu diesen Rezepten gehören:
+* BLASTING
+* CAMPFIRE
+* FURNACE
+* SHAPED
+* SHAPELESS
+* SMITHING
+* SMOKING
+* STONECUTTING
+Alle diese Rezepte sind defakto tatsächlich vorhanden, und können im PluginOrdner **'Recipes'** nachvollzogen werden. Und wenn in der jeweiligen Datei der Pfad **'IsModified'** auf **'true'** steht, werden auch vom Administrator vollzogene Änderungen an Minecraft Rezepten akzeptiert. Dies bedeutet, dass man mit dem Plugin TT, vorhandene Minecraft Rezepte modifizieren kann **UND** neue Rezepte erstellen kann. Einzig alleine die Rezepte des **SMITHING** können weder geändert werden noch neue hinzuerstellt werden! Wie diese Rezepte heißen kann man ebenfalls in der Rezeptlisten-Datei finden.<br>
+Zum erstellen von Rezepten, einfach in den jeweiligen Ordner der Rezepte eine neue Datei anlegen und von anderen Rezepten die Struktur übernehmen. Danach es zu den eigenen Vorlieben ändern.
+Noch anzumerken ist die Schreibweise, wie "reale" Minecraftrezepte in den Datein zu schreiben sind:
+```
+Rewards:
+  UnlockableRecipe:
+    '1':
+    - BLASTING:emerald_from_blasting_emerald_ore
+    - CAMPFIRE:baked_potato_from_campfire_cooking
+    - FURNACE:baked_potato
+    - SHAPED:bow
+    - SHAPELESS:bone_meal
+    - SMITHING:netherite_hoe_smithing
+    - SMOKING:baked_potato_from_smoking
+    - STONECUTTING:quartz_stairs_from_quartz_block_stonecutting
+```
+Es wird immer pro Level deklariert. Was auch auffällt ist, dass nach dem **:** bei bspw. `FURNACE:baked_potato`, der Dateiname des jeweiligen Rezeptes vermerkt ist. Somit gibt es dem Plugin die Info, dass es ein Rezept aus dem FURNACE nehmen muss mit dem Dateiname **baked_potato**. Dateinamen der realen Rezepte sind klein zu schreiben!
+
+Neben diesen "realen" Rezepten gibt es noch Rezepte, welche nicht als solchen in Minecraft bezeichnet werden.
+* ANVIL
+* BREWING
+* ENCHANTING
+* GRINDING
+Neben dem Unterschied dass es diese "Rezepte" in Minecraft als solches eigentlich nicht gibt, so werden sie doch immer angewandt. Das Plugin hat dazu nun eine andere Schreibweise eingeführt, damit man auf diese Rezepte auch zugreifen kann.
+```
+Rewards:
+  UnlockableRecipe:
+    '1':
+    - ANVIL:NETHERITE_HOE
+    - BREWING:NETHER_WART
+    - ENCHANTING:NETHERITE_HOE
+    - GRINDING:NETHERITE_HOE
+```
+Es ist zu sehen, dass anstelle des **kleingeschriebenen** Rezeptes, dort **großgeschriebene** Materialsnamen verzeichnet sind. Und genau das ist der Punkt. Anderes wie bei den realen Rezepten, wie hier das Material erwartet, was als Ergebnis danach herauskommt (ANVIL & ENCHANTING) oder, welches als einzelnes Edukt hineingegeben wird(BREWING & GRINDING). 
+
+Als letztes sei zu erwähnen, dass es auch Rezept gibt (Im Jargon sind das CraftComplexRecipe), die niemals angerührt werden können, da sie mit bestimmten Funktionen einher kommen:
+* suspicious_stew
+* firework_star
+* firework_star_fade
+* firework_rocket
+* book_cloning
+* banner_duplicate
+* shield_decoration
+* tipped_arrow
+* armor_dye
+* map_cloning
+* decorated_pot
+* repair_item
+* shulker_box_coloring
+Zusätzlich zu diesen einzelnen Rezepten, sind auch alle Rezepte, die für das Modifizieren von Rüstungsteilen auf Schmiedetischen sind(IM Jargon SmithingTrimRecipe), auch nicht modifizierbar oder berührbar. Quasi nur Vanilla. 
 
 ### Activity Reward
  
