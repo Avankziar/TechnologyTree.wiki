@@ -129,22 +129,23 @@ Nun ist Rezept nicht gleich Rezept. In Minecraft gibt es als Code **tatsächlich
 * SMOKING
 * STONECUTTING
 Alle diese Rezepte sind defakto tatsächlich vorhanden, und können im PluginOrdner **'Recipes'** nachvollzogen werden. Und wenn in der jeweiligen Datei der Pfad **'IsModified'** auf **'true'** steht, werden auch vom Administrator vollzogene Änderungen an Minecraft Rezepten akzeptiert. Dies bedeutet, dass man mit dem Plugin TT, vorhandene Minecraft Rezepte modifizieren kann **UND** neue Rezepte erstellen kann. Einzig alleine die Rezepte des **SMITHING** können weder geändert werden noch neue hinzuerstellt werden! Wie diese Rezepte heißen kann man ebenfalls in der Rezeptlisten-Datei finden.<br>
+Was auch zu erwähnen ist, ist dass man bitte für neue Rezept **NICHT** den Vorlaut **'minecraft-'** nutzt. Sondern ein eigene Deklarierung, welche mit dem eigenlichen Rezeptnamen mit einem Bindestrich getrennt ist!<br>
 Zum erstellen von Rezepten, einfach in den jeweiligen Ordner der Rezepte eine neue Datei anlegen und von anderen Rezepten die Struktur übernehmen. Danach es zu den eigenen Vorlieben ändern.
 Noch anzumerken ist die Schreibweise, wie "reale" Minecraftrezepte in den Datein zu schreiben sind:
 ```
 Rewards:
   UnlockableRecipe:
     '1':
-    - BLASTING:emerald_from_blasting_emerald_ore
-    - CAMPFIRE:baked_potato_from_campfire_cooking
-    - FURNACE:baked_potato
-    - SHAPED:bow
-    - SHAPELESS:bone_meal
-    - SMITHING:netherite_hoe_smithing
-    - SMOKING:baked_potato_from_smoking
-    - STONECUTTING:quartz_stairs_from_quartz_block_stonecutting
+    - BLASTING:minecraft-emerald_from_blasting_emerald_ore
+    - CAMPFIRE:minecraft-baked_potato_from_campfire_cooking
+    - FURNACE:minecraft-baked_potato
+    - SHAPED:minecraft-bow
+    - SHAPELESS:minecraft-bone_meal
+    - SMITHING:minecraft-netherite_hoe_smithing
+    - SMOKING:minecraft-baked_potato_from_smoking
+    - STONECUTTING:minecraft-quartz_stairs_from_quartz_block_stonecutting
 ```
-Es wird immer pro Level deklariert. Was auch auffällt ist, dass nach dem **:** bei bspw. `FURNACE:baked_potato`, der Dateiname des jeweiligen Rezeptes vermerkt ist. Somit gibt es dem Plugin die Info, dass es ein Rezept aus dem FURNACE nehmen muss mit dem Dateiname **baked_potato**. Dateinamen der realen Rezepte sind klein zu schreiben!
+Es wird immer pro Level deklariert. Was auch auffällt ist, dass nach dem **:** bei bspw. `FURNACE:minecraft-baked_potato`, der Dateiname des jeweiligen Rezeptes vermerkt ist. Somit gibt es dem Plugin die Info, dass es ein Rezept aus dem FURNACE nehmen muss mit dem Dateiname **minecraft-baked_potato**. Dateinamen der realen Rezepte sind klein zu schreiben! das **'minecraft-'** könnte ihr übrigens weglassen. Es wird im Code automatisch hinzugefügt.
 
 Neben diesen "realen" Rezepten gibt es noch Rezepte, welche nicht als solchen in Minecraft bezeichnet werden.
 * ANVIL
