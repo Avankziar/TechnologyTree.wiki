@@ -1,0 +1,39 @@
+An EventType is the internal name for an activity. The list of all [EventTypes](https://github.com/Avankziar/TechnologyTree/blob/main/src/main/java/me/avankziar/tt/spigot/objects/EventType.java) can be found here.
+
+As of May 5, 2024, the list is as follows:
+* BREAKING => Breaking down blocks
+* BREEDING => Pairing mobs. (Remuneration is paid for mating and feeding. Internally, however, they are two different events)
+* BREWING => Brewing potions.
+* BUCKET_EMPTYING => Emptying filled buckets.
+* BUCKET_FILLING => Filling bucket (No milk).
+* COLD_FORGING => Forging on the anvil. E.g. diamond pickaxe with a diamond or an enchanted book.
+* COMPOSTING => Filling biomatter into the composter.
+* COOKING => Cooking on a campfire.
+* CRAFTING => Crafting items using a 2*2 or 3*3 crafting space.
+* CREATE_PATH => Creating dirt paths.
+* DEBARKING => The debarking of tree trunks.
+* DRYING => Absorbing water with a “still” dry sponge.
+* DYING => The death of the player.
+* ENCHANTING => Enchanting at an enchantment table.
+* EXPLODING => The explosion of TNT.
+* FERTILIZING => Applying bone meal to soil etc.
+* FISHING => Fishing with a fishing rod. If a fish is caught, the entity must be taken into account here. Otherwise with a treasure etc. the item itself.
+* GRINDING => The use of the grindstone.
+* HARMING => Hurting a mob or player.
+* HARVESTING => Collecting sweet berries.
+* IGNITING => Igniting with a lighter.
+* ITEM_BREAKING => Breaking an item with a durability.
+* ITEM_CONSUME => Consuming food.
+* INTERACT => Interacting with workbenches, anvils etc. Clicking on mobs/NPC/players with the empty hand.
+* KILLING => Killing a mob/player.
+* MELTING => Melting/cooking in an oven.
+* MILKING => Milking a cow/goat/mushroom cow.
+* PLACING => Placing blocks.
+* RENAMING => Renaming items on the anvil.
+* SHEARING => Shearing of sheep.
+* SHEEP_DYE => Coloring sheep. Only counts if a different color is used than the sheep already has.
+* SMELTING => Melting in a furnace.
+* SMITHING => Forging at the blacksmith's table.
+* SMOKING => Cooking on a smoker.
+* STONECUTTING => Using the stone saw.
+* TAMING => Taming animals.
