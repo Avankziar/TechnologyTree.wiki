@@ -4,7 +4,7 @@ Welcome to the TechnologyTree (TT) Wiki!
 TT is a progression system that works like a technology tree system found in many other games.<br>
 This means that technologies have requirements that must be met in order to then pay the costs incurred in order to be able to enjoy their advantages. In order to use all technologies clearly in a GUI, the order is as follows:<br>
 After you have chosen from the main categories and their subcategories, you now have the choice of technologies.<br>
-This enables 53^3 = 148,877 possible technologies, as you can choose from a maximum of 53 main categories and then from 53^53 = 2,809 maximum possible subcategories. And that everything is **pro** [[Technology Tree|GER-How-to-PlayerAssociatedType]].
+This enables 53^3 = 148,877 possible technologies, as you can choose from a maximum of 53 main categories and then from 53^53 = 2,809 maximum possible subcategories. And that everything is **pro** [[Technology Tree|ENG-How-to-PlayerAssociatedType]].
 
 # Features
 * A progression system of main categories, subcategories and technologies.
