@@ -6,7 +6,7 @@ The normal operators, in other words, the (simple) comparison options, are writt
 ```
 "Value1:Comparison operation:Value2"
 ```
-For explanations of Value1 or Value2 see further [[below|ENG-How-to-ConditionQuery#variabledeclaration]].
+For explanations of Value1 or Value2 see further [[below|ENG-How-to-ConditionQuery#variable-declaration]].
 Possible comparison operators are:
 ```
 For Boolean(true/false) apply:
