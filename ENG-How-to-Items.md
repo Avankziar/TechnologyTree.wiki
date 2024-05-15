@@ -1,6 +1,6 @@
 Elements are defined in many files, but you can always use the following:
 (Keep in mind that most items have some sort of parent path)
-“
+```
 Blubb:
   Material: 'PLAYER_HEAD'
   HeadTexture: 'http://textures.minecraft.net/texture/9ae85f74f8e2c054b781a29fa9b25934ba63bb79f1de8a95b436d9bfdcaf4cd'
