@@ -1,13 +1,13 @@
 # Introduction
 In TT, groups are an association of players that is not limited in time.<br>
 Groups can be founded by any player who can afford the creation permission and the necessary costs. (The costs can be changed)<br>
-Once created, each group has direct access to the technology tree of the [[PlayerAssociatedType|GER-How-to-PlayerAssociatedType]] GROUP.
+Once created, each group has direct access to the technology tree of the [[PlayerAssociatedType|ENG-How-to-PlayerAssociatedType]] GROUP.
 
 # Settings
 In the config file you can change some values according to your wishes.<br>
 * **'Group.Creation.Cost.TTExp'** houses the formula to determine costs for creating a group.
-* **'Group.Level.MaximumAchievableLevel'** which represents the maximum achievable level of a group. [[See below|GER-How-to-Group#level]]
-* **'Group.DailyUpkeep.Active'** uses a boolean value to determine whether daily knowledge maintenance is carried out for groups. Should only be done on one server. [[See below|GER-How-to-Group#upkeep]]
+* **'Group.Level.MaximumAchievableLevel'** which represents the maximum achievable level of a group. [[See below|ENG-How-to-Group#level]]
+* **'Group.DailyUpkeep.Active'** uses a boolean value to determine whether daily knowledge maintenance is carried out for groups. Should only be done on one server. [[See below|ENG-How-to-Group#upkeep]]
 * **'Group.DailyUpkeep.Time'** is a time format that determines what time the daily knowledge maintenance takes place.
 * **'Group.DailyUpkeep.ActiveFromLevel'** is an indication of the level from which groups are asked to pay for daily knowledge maintenance.
 * **'Group.DailyUpkeep.CounterFailedUpkeepToReduceGroupLevel'** determines how many days groups that have to pay for daily knowledge maintenance cannot pay it in full. On the specified day, as well as repeated insolvency, the group level is reduced by one and the counter is reset.
@@ -28,7 +28,7 @@ There are ranks for groups. These are as follows:<br>
 * APPLICANT(6) => Technically a group rank. However, it is only there to determine that a certain player has applied to a group.
 
 The number behind the ranks has several meanings.<br>
-On the one hand, they have a causal connection with the [[group privileges|GER-How-to-Group#privilege]], more on that below. On the other hand, it shows the direct ranking of the ranks. The smaller the number, the higher the rank.<br>
+On the one hand, they have a causal connection with the [[group privileges|ENG-How-to-Group#privilege]], more on that below. On the other hand, it shows the direct ranking of the ranks. The smaller the number, the higher the rank.<br>
 However, as already described, any player with a rank higher or equal to **INVITEE(5)** is not a member of the group. This means you don't get access to the advantages of technologies that have already been activated, but you also aren't subject to any taxes.
 
 In addition to all of this, there is also the theoretical rank of Grandmaster. In most cases this is the founder of the group. This person has all privileges and can also grant all privileges to other group members. The Grandmaster **ALWAYS** has the rank of **MASTER** within him and cannot be demoted or, logically, promoted.
@@ -68,7 +68,7 @@ Upkeep is divided into two things.
 Member maintenance is about members of a group, the group itself, paying TTExp daily. This member maintenance can be controlled in two ways. Firstly through the rank-based member maintenance, also known as standard maintenance. This maintenance applies whenever players are promoted/demoted within the group. As well as when joining the group.<br>
 The second way to control is through player-linked member maintenance. This can always be set to any player by command. But keep in mind that if this is done with too many members, you may no longer be able to maintain the group's maintenance.
 
-Group maintenance is about the group itself making a kind of contribution to the “server”. This mechanic can be thought of as the amount of knowledge required to maintain the accumulated level of knowledge. (This means the [[GroupLevel|GER-How-to-Group#level]]).
+Group maintenance is about the group itself making a kind of contribution to the “server”. This mechanic can be thought of as the amount of knowledge required to maintain the accumulated level of knowledge. (This means the [[GroupLevel|ENG-How-to-Group#level]]).
 
 Another way to get TTExp into the group is to donate your TTExp to the group. Each player in each group can donate their TTExp by adding an optional group name at the end of the command. If a player is in a group and wants to donate his own group, he can leave the optional group name at the end of the command.
 
