@@ -1,0 +1,35 @@
+ToolType is a definition of materials. These apply in various forms of declaration in the technology files. For example, these are needed if you want to declare rewards for activities.
+The tool types include:
+* HAND => The **empty** hand, without an item in the selection bar
+* WOODEN_SHOVEL => Wooden shovel
+* STONE_SHOVEL => Stone shovel
+* IRON_SHOVEL => Iron shovel
+* GOLDEN_SHOVEL => Gold shovel
+* DIAMOND_SHOVEL => Diamond shovel
+* NETHERITE_SHOVEL => Netherite shovel
+* WOODEN_HOE => Wooden hoe
+* STONE_HOE => Stone hoe
+* IRON_HOE => Iron Hoe
+* GOLDEN_HOE => Gold Hoe
+* DIAMOND_HOE => Diamond hoe
+* NETHERITE_HOE => Netherite hoe
+* WOODEN_AXE => Wooden axe
+* STONE_AXE => Stone axe
+* IRON_AXE => Iron axe
+* GOLDEN_AXE => Gold axe
+* DIAMOND_AXE => Diamond axe
+* NETHERITE_AXE => Netherite axe
+* WOODEN_PICKAXE => Wooden pickaxe
+* STONE_PICKAXE => Stone pickaxe
+* IRON_PICKAXE => Iron pickaxe
+* GOLDEN_PICKAXE => Gold pickaxe
+* DIAMOND_PICKAXE => Diamond pickaxe
+* NETHERITE_PICKAXE => Netherite pickaxe
+* WOODEN_SWORD => Wooden sword
+* STONE_SWORD => Stone sword
+* IRON_SWORD => Iron sword
+* GOLDEN_SWORD => Gold sword
+* DIAMOND_SWORD => Diamond sword
+* NETHERITE_SWORD => Netherite sword
+* BOW => bow
+* FISHING_ROD => Fishing rod
