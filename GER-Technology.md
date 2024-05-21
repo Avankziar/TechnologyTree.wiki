@@ -104,7 +104,7 @@ Unter den einmaligen Belohnungen, sind die Belohnungen zu verstehen, die alleine
 
 #### Recipes
 Recipes (dt. Rezepte) sind die normalen Minecraft Rezepte, welche bspw. beim Crafting oder Brennen in Öfen Verwendung finden.<br>
-Das Plugin handelt die Rezepte so (Standarteinstellung), als würde der Spieler kein einziges Rezept kennen. Und es verhindert auch aktiv, dass der Spieler Rezepte anwenden kann, wenn er nicht kennt(Vom Plugin aus gesehen).<br<
+Das Plugin handelt die Rezepte so (Standarteinstellung), als würde der Spieler kein einziges Rezept kennen. Und es verhindert auch aktiv, dass der Spieler Rezepte anwenden kann, wenn er nicht kennt(Vom Plugin aus gesehen).<br>
 Folgende Rezepttypen gibt es:
 * SHAPED => Gehört zu den Craftingrezepten in einem 2*2 oder 3*3 Raster, wobei hier die Position aller Eduktmaterialien festgeschrieben sind. Spitzhacke
 * SHAPELESS => Gehört zu den Craftingrezepten in einem 2*2 oder 3*3 Raster, wobei hier die Position aller Eduktmaterialien **nicht** festgeschrieben sind. Bsp.: Feuerzeug
@@ -128,10 +128,10 @@ Nun ist Rezept nicht gleich Rezept. In Minecraft gibt es als Code **tatsächlich
 * SMITHING
 * SMOKING
 * STONECUTTING
-Alle diese Rezepte sind defakto tatsächlich vorhanden, und können im PluginOrdner **'Recipes'** nachvollzogen werden. Und wenn in der jeweiligen Datei der Pfad **'IsModified'** auf **'true'** steht, werden auch vom Administrator vollzogene Änderungen an Minecraft Rezepten akzeptiert. Dies bedeutet, dass man mit dem Plugin TT, vorhandene Minecraft Rezepte modifizieren kann **UND** neue Rezepte erstellen kann. Einzig alleine die Rezepte des **SMITHING** können weder geändert werden noch neue hinzuerstellt werden! Wie diese Rezepte heißen kann man ebenfalls in der Rezeptlisten-Datei finden.<br>
+Alle diese Rezepte sind defakto tatsächlich vorhanden, und können im PluginOrdner **'Recipes'** nachvollzogen werden. Und wenn in der jeweiligen Datei der Pfad **'IsModified'** auf **'true'** steht, werden auch vom Administrator vollzogene Änderungen an Minecraft Rezepten akzeptiert. Dies bedeutet, dass man mit dem Plugin TT, vorhandene Minecraft Rezepte modifizieren kann **UND** neue Rezepte erstellen kann. Einzig alleine die Rezepte des **SMITHING** können weder geändert werden noch neue hinzuerstellt werden! (Minecraft hat die so umgeändert, dass eine Configbasierender Zugriff und Änderung, andere temporäre Schmiederezepte nicht mehr funktionieren würden.) Wie diese Rezepte heißen kann man ebenfalls in der Rezeptlisten-Datei finden.<br>
 Was auch zu erwähnen ist, ist dass man bitte für neue Rezept **NICHT** den Vorlaut **'minecraft-'** nutzt. Sondern ein eigene Deklarierung, welche mit dem eigenlichen Rezeptnamen mit einem Bindestrich getrennt ist!<br>
 Zum erstellen von Rezepten, einfach in den jeweiligen Ordner der Rezepte eine neue Datei anlegen und von anderen Rezepten die Struktur übernehmen. Danach es zu den eigenen Vorlieben ändern.
-Noch anzumerken ist die Schreibweise, wie "reale" Minecraftrezepte in den Datein zu schreiben sind:
+Noch anzumerken ist die Schreibweise, wie "reale" Minecraftrezepte in den Dateien zu schreiben sind:
 ```
 Rewards:
   UnlockableRecipe:
@@ -145,9 +145,9 @@ Rewards:
     - SMOKING:minecraft-baked_potato_from_smoking
     - STONECUTTING:minecraft-quartz_stairs_from_quartz_block_stonecutting
 ```
-Es wird immer pro Level deklariert. Was auch auffällt ist, dass nach dem **:** bei bspw. `FURNACE:minecraft-baked_potato`, der Dateiname des jeweiligen Rezeptes vermerkt ist. Somit gibt es dem Plugin die Info, dass es ein Rezept aus dem FURNACE nehmen muss mit dem Dateiname **minecraft-baked_potato**. Dateinamen der realen Rezepte sind klein zu schreiben! das **'minecraft-'** könnte ihr übrigens weglassen. Es wird im Code automatisch hinzugefügt.
+Es wird immer pro Level deklariert. Was auch auffällt ist, dass nach dem **:** bei bspw. `FURNACE:minecraft-baked_potato`, der Dateiname des jeweiligen Rezeptes vermerkt ist. Somit gibt es dem Plugin die Info, dass es ein Rezept aus dem FURNACE nehmen muss mit dem Dateiname **minecraft-baked_potato**. Dateinamen der realen Rezepte sind klein zu schreiben! Das **'minecraft-'** könnte ihr übrigens weglassen (Gilt nur für Minecraft native Rezepte). Es wird im Code automatisch hinzugefügt.
 
-Neben diesen "realen" Rezepten gibt es noch Rezepte, welche nicht als solchen in Minecraft bezeichnet werden.
+Neben diesen "realen" Rezepten gibt es noch Rezepte, welche nicht als solchen in Minecraft, aber im Plugin, bezeichnet werden.
 * ANVIL
 * BREWING
 * ENCHANTING
@@ -162,7 +162,7 @@ Rewards:
     - ENCHANTING:NETHERITE_HOE
     - GRINDING:NETHERITE_HOE
 ```
-Es ist zu sehen, dass anstelle des **kleingeschriebenen** Rezeptes, dort **großgeschriebene** Materialsnamen verzeichnet sind. Und genau das ist der Punkt. Anderes wie bei den realen Rezepten, wie hier das Material erwartet, was als Ergebnis danach herauskommt (ANVIL & ENCHANTING) oder, welches als einzelnes Edukt hineingegeben wird(BREWING & GRINDING). 
+Es ist zu sehen, dass anstelle des **kleingeschriebenen** Rezeptes, dort **großgeschriebene** Materialsnamen verzeichnet sind(Und auch immer ohne den Zusatzt 'minecraft-'). Und genau das ist der Punkt. Anderes wie bei den realen Rezepten, wird hier das Material erwartet, was als Ergebnis danach herauskommt (ANVIL & ENCHANTING) oder welches als einzelnes Edukt hineingegeben wird (BREWING & GRINDING). 
 
 Als letztes sei zu erwähnen, dass es auch Rezept gibt (Im Jargon sind das CraftComplexRecipe), die niemals angerührt werden können, da sie mit bestimmten Funktionen einher kommen:
 * suspicious_stew
@@ -210,7 +210,7 @@ Rewards:
 Wieder wird pro Technologielevel unterschieden. Auch wird hier unterschieden, welches Werkzeug/Waffe/Rüstung (Material) etc. welche Verzauberung erhalten kann. Was keine Rolle spielt ist, ist welches Level die Verzauberung hinterher hat.
 
 Sollte man noch **keine** Verzauberung auf Item platzieren können, so wird automatisch der **Fluch des Verschwindens** angegeben.<br>
-Wenn dann verzaubert wird, werden alle Verzauberungen, welche theoretisch platziert werden sollen gecheckt, ob der Spieler diese auch erhalten kann. Wenn nicht, werden diese entfernt.
+Wenn dann verzaubert wird, werden alle Verzauberungen, welche theoretisch platziert werden sollen, gecheckt, ob der Spieler diese auch erhalten kann. Wenn nicht, werden diese entfernt.
 
 #### Command
 Command (dt. Befehl) ist eine Anweisung, welche Befehle beim Freischalten der Technologien ausgeführt werden sollen. Auch wieder per Technologielevel aufgetrennt.
@@ -224,7 +224,7 @@ Rewards:
 Folgende Bedeutungen existieren:
 * Zeile 1 deutet darauf hin, dass es ein Befehl für die Spigot Ebene ist. Dazu das `int` weißt darauf hin, dass für den Replacer %value% eine Ganzzahl zu nutzen ist. Es wird dabei immer abgrunden auf die untere nächste Ganzzahl. Aus bspw. 15.889 wird 15.
 * Zeile 2 deutet darauf hin, dass es ein Befehl für die Bungee Ebene ist. Dazu das `double` weiß darauf hin, dass für den Replacer %value% eine Gleitkommazahl erwartet wird. Bspw. 15.889 etc.
-Es ist anzumerken dass es **immer** ein Konsolebefehl ist. Sonst könnte es ja jeder Spieler immer ausführen.
+Es ist anzumerken dass es **immer** ein Konsolenbefehl ist. Sonst könnte es ja jeder Spieler immer ausführen.
 
 #### Item
 Beim Item wird einfach das deklarierte Item-Datei im Item-Ordner gesucht und mit der Anzahl verrechnet und dem Spieler gegeben. Sollte der Spieler ein volles Inventar haben, wird der Rest einfach gedroppt.
@@ -234,7 +234,7 @@ Rewards:
      1:
      - sword_y:64
 ```
-Bedeutet hier, die Datei mit dem Namen **'sword_y'** wird gesucht und mit einer Anzahl von 64 mal dem Spieler gegeben. Es sollte nur mit dem Material MaxStack gearbeitet werden. Aka für Eier nicht mehr al 16 Stück oder Erde nicht mehr als 64 Stück.
+Bedeutet hier, die Datei mit dem Namen **'sword_y'**.yml wird gesucht und mit einer Anzahl von 64 mal dem Spieler gegeben. Es sollte nur mit dem Material MaxStack gearbeitet werden. Aka für Eier nicht mehr al 16 Stück oder Erde nicht mehr als 64 Stück.
 
 #### Modifier
 _Erklärung folgt..._
@@ -265,11 +265,45 @@ Rewards:
     1:
     - BREAKING:DIRT:null:tool=HAND:canAccess=true:ttexp=0.5:vaexp=20:vault=1.0:cmd=spigot,int,give %player% DIAMOND %value%=1.0
     - KILLING:null:COW:tool=WOODEN_SWORD:canAccess=true:ttexp=1.23:vaexp=1:default=1.0
+    - INTERACT:CRAFTING_TABLE:null
 ```
 * In der Zeile 1 soll man Erde (DIRT) abbauen (BREAKING) mit der Hand (HAND). Man bekommt dafür 0.5 TTExp, 20 VanillaExp, 1 Geld im Vault Währungssystem sowie soll für Spigot ein /give Avankziar DIAMOND 1 aufgeführt werden. Das **int** weißt auf eine Ganzzahl hin.
 * In der Zeile 2 soll man Kühe (COW) töten (KILLING) mit einem und nur einem Holzschwert (WOODEN_SWORD). Es gibt 1.23 TTExp, 1 Vanilla Exp und IFH Standart Währung von 1.0 Geld.
+* In der Zeile 3 ist eine generelle Zugriffserlaubnis deklariert. Bedeutet, dass man dadurch nun mit diesem Block interagieren kann. (Gibt es auch für Mobs). Nur bekommt man hier kein Geld oder sonstiges. (Was auch gehen würde).
 
 #### DropChance
+DropChance ist mit anderen Worten ausgedrückt, mit welcher Wahrscheinlichkeit, bei welcher Tätigkeit und mit welchem Werkzeug, Items droppen. Da von den Standarteinstellungen her, keine Vanilla Drops droppen. Bedeutet, wenn man mit der Hand oder anderem bspw. Holzbretter abbaut, droppen diese nur, wenn es hier deklariert wurde und man diese Technologie hat.<br>
+Man deklariert sie folgendermaßen:
+```
+Rewards:
+  DropChance:
+    '1':
+    - BREAKING:HAND:OAK_LOG:null:mat=OAK_LOG:1:1.0
+    - BREAKING:HAND:OAK_LOG:null:mat=OAK_LOG:2:0.5
+```
+Die angegebene Werte bedeuten folgendes:
+* [[EventType|GER-How-to-EventType]] => Der EventType bei was etwas droppen soll.
+* [[ToolType|GER-How-to-ToolType]] => Bei welchem Werkzeug soll etwas droppen.
+* Bei welchem Blockmaterial oder ein danach bei welchem Mob soll etwas droppen. Diese schließen sich jeweils aus. Ist das eine deklariert, wird das andere automatisch **null**
+* Welches Material (**mat=**) oder Item (**item=**, aus dem Items Ordner) soll droppen.
+* Wieviel soll droppen.
+* Mit welcher Wahrscheinlichkeit soll etwas droppen. (1.0 gleich 100%)
+Das sorgt dafür, dass man die komplette Freiheit hat, einzustellen, was wann und wo droppen soll.<br>
+Im übrigen, braucht man auch nicht bei der Menge von 1 starten. Man muss aber bedenken, dass wenn der Spieler die jetztige Wahrscheinlichkeit nicht geschafft hat, bekommt er die Anzahl von der vorherigen (Falls eine vorhanden war).
+
 #### SilkTouch DropChance
+
+##### DropChance Formula
+Bei den DropChancen wird mit verschiedenen Faktoren kalkuliert, ob der Spieler die Wahrscheinlichkeit bestanden hat.<br>
+Der Ablauf ist folgendermaßen:<br>
+* Zuerst wird unterschieden, ob das Werkzeug, welches benutzt wurde, Behutsamkeit hat. (Falls man denn eines benutzt hat). Da wird sofort die beiden Dropchancen getrennt, jedoch der weitere Ablauf bleibt der gleiche. Man greift am ende nur auf andere Items/Materialien zum Droppen zu.
+* Danach wird das Glückseffekt des Spielers kontrolliert. Der Glückseffekt kann man nur über einen Befehl oder einen Trank bekommen, welcher selbst nur im  Creative existiert.
+* Danach werden Externe Booster mit aufgeschrieben.
+* Nun wird die Verzauberungen Plünderung(Waffen)/Glück(Werkzeuge)/Glück des Meeres(Angel) bestimmt. Je nachdem was nun gerade gemacht hat. Das nennen wir hier mal GlücksVerzauberung oder GlückVz.
+Sollte nun der GlücksEffekt und die GlücksVz. vorhanden sein, aka über 0 (Effektstufe min. 1 und Verzauberungslevel min. 1), wird folgendes angewandt:
+```
+
+```
+* 
 
 # Database Stuff
