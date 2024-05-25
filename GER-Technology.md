@@ -287,7 +287,7 @@ Die angegebene Werte bedeuten folgendes:
 * Bei welchem Blockmaterial oder ein danach bei welchem Mob soll etwas droppen. Diese schließen sich jeweils aus. Ist das eine deklariert, wird das andere automatisch **null**
 * Welches Material (**mat=**) oder Item (**item=**, aus dem Items Ordner) soll droppen.
 * Wieviel soll droppen.
-* Mit welcher Wahrscheinlichkeit soll etwas droppen. (1.0 gleich 100%)
+* Mit welcher Wahrscheinlichkeit soll etwas droppen. (1.0 gleich 100%, siehe [[hier|GER-Technology#dropchance-formula]])
 Das sorgt dafür, dass man die komplette Freiheit hat, einzustellen, was wann und wo droppen soll.<br>
 Im übrigen, braucht man auch nicht bei der Menge von 1 starten. Man muss aber bedenken, dass wenn der Spieler die jetztige Wahrscheinlichkeit nicht geschafft hat, bekommt er die Anzahl von der vorherigen (Falls eine vorhanden war).
 
@@ -299,11 +299,14 @@ Der Ablauf ist folgendermaßen:<br>
 * Zuerst wird unterschieden, ob das Werkzeug, welches benutzt wurde, Behutsamkeit hat. (Falls man denn eines benutzt hat). Da wird sofort die beiden Dropchancen getrennt, jedoch der weitere Ablauf bleibt der gleiche. Man greift am ende nur auf andere Items/Materialien zum Droppen zu.
 * Danach wird das Glückseffekt des Spielers kontrolliert. Der Glückseffekt kann man nur über einen Befehl oder einen Trank bekommen, welcher selbst nur im  Creative existiert.
 * Danach werden Externe Booster mit aufgeschrieben.
-* Nun wird die Verzauberungen Plünderung(Waffen)/Glück(Werkzeuge)/Glück des Meeres(Angel) bestimmt. Je nachdem was nun gerade gemacht hat. Das nennen wir hier mal GlücksVerzauberung oder GlückVz.
-Sollte nun der GlücksEffekt und die GlücksVz. vorhanden sein, aka über 0 (Effektstufe min. 1 und Verzauberungslevel min. 1), wird folgendes angewandt:
-```
+* Nun wird die Verzauberungen Plünderung(Waffen)/Glück(Werkzeuge)/Glück des Meeres(Angel) bestimmt. Je nachdem was nun gerade gemacht hat. Das nennen wir hier mal GlücksVerzauberung.
+Sollte nun der GlücksEffekt(Ef) und die GlücksVerzauberung(Vz vorhanden sein, aka über 0 (Effektstufe min. 1 und Verzauberungslevel min. 1), wird folgendes angewandt:
+![DropChance Formula All](https://github.com/Avankziar/TechnologyTree/assets/48923414/ebd1539f-dfa6-4be3-97cc-adacdfa30eac)
 
-```
-* 
+Sollte nur Glücksverzauberung über 0 sein:
+![DropChance Formula Enchantment](https://github.com/Avankziar/TechnologyTree/assets/48923414/ed61687a-bbe7-4649-9b6b-4afff6f4661a)
+
+Und für nur Glückseffekte:
+![DropChance Formula Only PotionEffect](https://github.com/Avankziar/TechnologyTree/assets/48923414/8f2b6699-f42b-47e4-b91d-90b4928e8476)
 
 # Database Stuff
