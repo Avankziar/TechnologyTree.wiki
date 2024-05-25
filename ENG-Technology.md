@@ -1,4 +1,4 @@
-Technology is a collection of information. These determine, for example, what is displayed in a GUI, what advantages/disadvantages you get, etc. The technology is subordinate to a [[SubCategory||ENG-SubCategory]].<br>
+Technology is a collection of information. These determine, for example, what is displayed in a GUI, what advantages/disadvantages you get, etc. The technology is subordinate to a [[SubCategory|ENG-SubCategory]].<br>
 Technologies are created using Yaml file format.
 
 # File information
