@@ -8,6 +8,8 @@ Technology [[ENG|ENG-Technology]] [[GER|GER-Technology]]
 * One Time Reward [[ENG|ENG-Technology#onetime-reward]] [[GER|GER-Technology#onetime-reward]]
 * * Recipe [[ENG|ENG-Technology#recipes]] [[GER|GER-Technology#recipes]]
 * Activity Reward [[ENG|ENG-Technology#activity-reward]] [[GER|GER-Technology#activity-reward]]
+* * Interaction [[ENG|ENG-Technology#interactions]] [[GER|GER-Technology#interactions]]
+* * DropChance [[ENG|ENG-Technology#dropchance]] [[GER|GER-Technology#dropchance]]
 
 How to<br>
 * ConditionQuery [[ENG|ENG-How-to-ConditionQuery]] [[GER|GER-How-to-ConditionQuery]]
