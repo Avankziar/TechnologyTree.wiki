@@ -1,4 +1,4 @@
-Technology is a collection of information. These determine, for example, what is displayed in a GUI, what advantages/disadvantages you get, etc. The technology is subordinate to a [[SubCategory|GER-SubCategory]].<br>
+Technology is a collection of information. These determine, for example, what is displayed in a GUI, what advantages/disadvantages you get, etc. The technology is subordinate to a [[SubCategory||ENG-SubCategory]].<br>
 Technologies are created using Yaml file format.
 
 # File information
@@ -6,13 +6,13 @@ The following values are considered the basic information of a technology:
 * Internal name => This is the file name itself (so no path within the file!). Without space!
 * **'Displayname'** => Is the path to display name. This is used as a value for commands or chat.
 * **'MaximalTechnologyLevelToResearch'** => Is the maximum level of the technology.
-* **'PlayerAssociatedType'** => The [[PlayerAssociatedType|GER-How-to-PlayerAssociatedType]] determines which technology tree the technology belongs to.
+* **'PlayerAssociatedType'** => The [[PlayerAssociatedType|ENG-How-to-PlayerAssociatedType]] determines which technology tree the technology belongs to.
 * **'GuiSlot'** => Determines where the representative item is in the Gui. (There can of course be 1 Technology per slot in the same SubCategory. This means that if two or more technologies take up this space, they will overwrite each other.)
 * **'IfBoosterDurationUntilExpiration'** => A time format (**'Xd-XH-Xm-Xs'**, where technologytype]] a BOOSTER is how long it lasts until it expires.  
-* **'OverlyingSubCategory'** => Determines the technology's overlying [[SubCategory|GER-SubCategory]].
+* **'OverlyingSubCategory'** => Determines the technology's overlying [[SubCategory|ENG-SubCategory]].
 
 # Global Technology
-A special area of technology is the path **'OnlyForGlobal'**, or **'ForUninvolvedPollParticipants'**. These paths only have to do with the [[GLOBAL|GER-How-to-PlayerAssociatedType]] technology tree. These values are used for the [[survey system|GER-Globalpoll]].
+A special area of technology is the path **'OnlyForGlobal'**, or **'ForUninvolvedPollParticipants'**. These paths only have to do with the [[GLOBAL|ENG-How-to-PlayerAssociatedType]] technology tree. These values are used for the [[survey system|ENG-Globalpoll]].
 It should also be mentioned here that if the technology is not GLOBAL, this area can be completely ignored or deleted.
 
 # TechnologyType
@@ -21,7 +21,7 @@ This declaration has internal reasons. They help the plugin to take shortcuts in
 There are the following values:
 * **SIMPLE** => For permanent technologies, which maximum level is 1. Meaning this type of technology can only be unlocked once without ever expiring again.
 * **MULTIPLE** => For permanent technologies, which maximum level is unlimited. This means this type of technology can have multiple levels, each of which can only be unlocked once.
-* **BOOSTER** => For temporary technologies, which maximum level is 1. Means this type of technology can only be unlocked once, until it expires and can be unlocked again. Annotation! This TechnologyType has nothing to do with the [[External Booster|GER-Extern-Booster]]. The TechnologyType is just a name declaration, while the external boosters have an advantage/disadvantage as a permanent or temporary effect on activity rewards.
+* **BOOSTER** => For temporary technologies, which maximum level is 1. Means this type of technology can only be unlocked once, until it expires and can be unlocked again. Annotation! This TechnologyType has nothing to do with the [[External Booster|ENG-Extern-Booster]]. The TechnologyType is just a name declaration, while the external boosters have an advantage/disadvantage as a permanent or temporary effect on activity rewards.
 Annotation! At this point, there is no TechnologyType that has temporary and unlimited levels.
 
 # EntryQueryStatus
@@ -40,19 +40,19 @@ From these values you can now deduce which of the following sections you are in.
 The part with the path **'RequirementToSee'** is one of the provisions that is taken if the player has not researched the current technology level. This should now determine whether the technology in the GUI can even be seen by the player.<br>
 The following paths belong to the general part in this part:
 * **'ShowDifferentItemIfYouNormallyDontSeeIt'** => A Boolean value (**true/false**) that determines whether if the player **can't** see the technology, they will be shown another item instead should.
-* **'[[ConditionQuery|GER-How-to-ConditionQuery]]'** => Is the instruction in text form that determines whether the player can see this technology in the GUI.
+* **'[[ConditionQuery|ENG-How-to-ConditionQuery]]'** => Is the instruction in text form that determines whether the player can see this technology in the GUI.
 
 ##NotSee 
 This part belongs to the area that is only shown to the player when he cannot actually see it, but instead another item is shown to him as information in the GUI.<br>
-The following paths included in the file with the path **'ItemIfYouCannotSee'** determine what the item looks like. These settings can be found [[here|GER-How-to-Items]].
+The following paths included in the file with the path **'ItemIfYouCannotSee'** determine what the item looks like. These settings can be found [[here|ENG-How-to-Items]].
 
 ## To See
 This part still belongs to the same area where the plugin determines whether the player can see the technology. However, the point here is that the player can see the technology, but cannot research it.
-The following paths included in the file with the path **'ItemIfYouCanSee'** determine what the item looks like. These settings can be found [[here|GER-How-to-Items]].
+The following paths included in the file with the path **'ItemIfYouCanSee'** determine what the item looks like. These settings can be found [[here|ENG-How-to-Items]].
 
 # RequirementToResearch
 This area applies to whether the player can research/unlock the technology.
-* **'[[ConditionQuery|GER-How-to-ConditionQuery]]'** => Here we now have to determine whether the player who can already see the technology could also unlock it.
+* **'[[ConditionQuery|ENG-How-to-ConditionQuery]]'** => Here we now have to determine whether the player who can already see the technology could also unlock it.
 
 ## Cost
 Since it is now a question of the player potentially being able to unlock technologies, costs for the activation can now also be determined.
@@ -88,7 +88,7 @@ All formulas given here can contain the following replacers:
 
 ##ToResearch
 The area with the path **'RequirementToResearch'** is responsible for researching/unlocking.<br>
-Under **'IfYouCanResearchIt'** **per level to be researched** is defined** what the GUI item should look like. For example, if **'IfYouCanResearchIt.1'** is there as a path, this is the item for the first level of the technology. How to set items can be found [[here|GER-How-to-Items]].
+Under **'IfYouCanResearchIt'** **per level to be researched** is defined** what the GUI item should look like. For example, if **'IfYouCanResearchIt.1'** is there as a path, this is the item for the first level of the technology. How to set items can be found [[here|ENG-How-to-Items]].
 
 ##Researched
 Under the same path **'RequirementToResearch'**, but the different underlying path **'ItemIfYouHaveResearchedIt'** everything is declared what the item should look like when the player has researched all levels in the technology.
@@ -245,13 +245,13 @@ _Explanation follows..._
 Activity Rewards are rewards that are given for carrying out activities with special tools on a special block/mob.
 
 ### Interactions
-Interactions are actually the largest part of these activity rewards. They determine how much TTExp, VanillaExp, money and executed commands are carried out for which activity, with which material/mob and with which tool. When we talk about tools in the course of this and the following explanations, we mean the [[ToolType|GER-How-to-ToolType]].<br>
+Interactions are actually the largest part of these activity rewards. They determine how much TTExp, VanillaExp, money and executed commands are carried out for which activity, with which material/mob and with which tool. When we talk about tools in the course of this and the following explanations, we mean the [[ToolType|ENG-How-to-ToolType]].<br>
 The following declaration form must be adhered to. Each section is separated by a **:** (colon). The first three values are **not optional** and **must be written in this exact order**:
-* [[EventType|GER-How-to-EventType]] => The activity itself. Or to put it another way, what is being done?
+* [[EventType|ENG-How-to-EventType]] => The activity itself. Or to put it another way, what is being done?
 * Block material => Which block material is meant for the activity. **If it is a mob**, this part is declared as **null** (the word, not the number).
 * EntityType => Which mob is meant for the activity. **If it is a block**, this part is declared as **null** (the word, not the number).
 After these three values, all subsequent values are **optional**. The order doesn't matter either:
-* [[ToolType|GER-How-to-ToolType]] => Which tool is included in this activity. If the item that is meant does not appear in the ToolType list, **HAND** is always meant.
+* [[ToolType|ENG-How-to-ToolType]] => Which tool is included in this activity. If the item that is meant does not appear in the ToolType list, **HAND** is always meant.
 * CanAccess => Describes the truth value for access. This value only becomes important if it is negated. Otherwise, even if it is not written down, it is always **true**. (Of course you can also write it down for clarity)
 * TTExp => The TTExp to receive upon successful execution. It is noted that for TTExp, VanillaExp, Money and Orders all values behave with other rewards of exactly the same type Additional. Aka if these exact values occur again in another technology, both will be counted together as a reward.
 * VanillaExp => Written as **vaexp**. The Vanilla Exp to be obtained upon successful execution.
@@ -281,12 +281,12 @@ Rewards:
      - BREAKING:HAND:OAK_LOG:null:mat=OAK_LOG:2:0.5
 ```
 The values given mean the following:
-* [[EventType|GER-How-to-EventType]] => The event type at which something should drop.
-* [[ToolType|GER-How-to-ToolType]] => Which tool should something drop.
+* [[EventType|ENG-How-to-EventType]] => The event type at which something should drop.
+* [[ToolType|ENG-How-to-ToolType]] => Which tool should something drop.
 * From which block material or then from which mob something should drop. These are mutually exclusive. If one is declared, the other automatically becomes **null**
 * Which material (**mat=**) or item (**item=**, from the items folder) should drop.
 * How much should drop.
-* What is the probability of something dropping. (1.0 equals 100%, see [[here|GER-Technology#dropchance-formula]])
+* What is the probability of something dropping. (1.0 equals 100%, see [[here|ENG-Technology#dropchance-formula]])
 This ensures that you have complete freedom to set what should drop, when and where.<br>
 By the way, you don't need to start with the quantity 1. But you have to keep in mind that if the player doesn't get the current probability, he gets the number from the previous one (if there was one).
 
