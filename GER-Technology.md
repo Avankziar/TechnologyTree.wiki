@@ -301,6 +301,7 @@ Der Ablauf ist folgendermaßen:<br>
 * Danach wird das Glückseffekt des Spielers kontrolliert. Der Glückseffekt kann man nur über einen Befehl oder einen Trank bekommen, welcher selbst nur im  Creative existiert.
 * Danach werden Externe Booster mit aufgeschrieben.
 * Nun wird die Verzauberungen Plünderung(Waffen)/Glück(Werkzeuge)/Glück des Meeres(Angel) bestimmt. Je nachdem was nun gerade gemacht hat. Das nennen wir hier mal GlücksVerzauberung.
+
 Sollte nun der GlücksEffekt(Ef) und die GlücksVerzauberung(Vz vorhanden sein, aka über 0 (Effektstufe min. 1 und Verzauberungslevel min. 1), wird folgendes angewandt:<br>
 BaseChance = in der Datei angegebene Wahrscheinlichkeit<br>
 ExternBooster = externe Booster, welche durch Befehle vergeben werden<br>
